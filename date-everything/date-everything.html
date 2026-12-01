@@ -30,8 +30,7 @@
                     <p class="hero-description-text">A codesign project with a player who loves immersive 3D games but gets motion sick from them. Together we shaped a set of camera and comfort settings, then built a playable prototype.</p>
                         <div class="meta-group">
                             <div class="meta-item"><span class="meta-label">MY ROLE</span><strong class="meta-value">User Researcher, UX Prototyper</strong></div>
-                            <div class="meta-item"><span class="meta-label">DURATION</span><strong class="meta-value">3 Months (2026)</strong></div>
-                            <div class="meta-item"><span class="meta-label">PROJECT TYPE</span><strong class="meta-value">Team of 3</strong></div>
+                            <div class="meta-item"><span class="meta-label">DURATION</span><strong class="meta-value">Sep - Dec 2026</strong></div>
                         </div>
                     <p class="credit-row">With <strong>Jasmine Voon</strong> and <strong>Oluwanifemi Orekoya</strong></p>
                 </div>
@@ -40,7 +39,7 @@
                     <a class="visual-frame" href="../images/date-everything/thumbnail.png" target="_blank" rel="noopener">
                         <img src="../images/date-everything/thumbnail.png" alt="Thumbnail image for the Date Everything project">
                     </a>
-                    <figcaption>The settings menu our participant sketched with us</figcaption>
+                    <figcaption>Original gameplay from Date Everything!, showcasing its first-person perspective and vibrant visual effects.</figcaption>
                 </figure>
             </section>
 
@@ -60,23 +59,23 @@
                         <div class="overview-card card-peach">
                             <div class="overview-card-icon"><i class="fa-solid fa-gamepad"></i></div>
                             <h3>Problem</h3>
-                            <p>Fast or unpredictable camera movement makes our participant nauseous, so she picks games her body can handle instead of the ones she wants.</p>
+                            <p>Motion sickness limits what our participant can play, regardless of what she enjoys.</p>
                         </div>
                         <div class="overview-card card-blue">
-                            <div class="overview-card-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <div class="overview-card-icon"><i class="fa-solid fa-users"></i></div>
                             <h3>Approach</h3>
-                            <p>An interview, then a codesign session where she chose a concept, listed features and sketched her ideal settings.</p>
+                            <p>Through interviews and co-design, we worked with our participant to shape her ideal gaming experience.</p>
                         </div>
                         <div class="overview-card card-green">
                             <div class="overview-card-icon"><i class="fa-solid fa-sliders"></i></div>
                             <h3>Outcome</h3>
-                            <p>“Comfort Edition,” a playable prototype of Date Everything! with her requested camera and comfort settings.</p>
+                            <p>A playable prototype inspired by Date Everything!, featuring personalized camera and comfort controls.</p>
                         </div>
                     </div>
 
                     <div class="core-takeaway reveal-right">
                         <span class="ct-tag"><i class="fa-solid fa-circle-question"></i> Design Question</span>
-                        <p class="ct-quote">How might we make camera settings and viewing perspectives <em>accessible and customizable</em> for motion-sensitive players, so they can enjoy more games and play comfortably with others?</p>
+                        <p class="ct-quote">How might we give motion-sensitive players <em>greater control over their gaming experience</em> so they can play the games they love?</p>
                     </div>
                 </section>
 
@@ -87,39 +86,80 @@
                         <span class="sprint-num">02</span>
                         <div>
                             <h2 id="h-research">Understanding Our Participant</h2>
-                            <p class="sprint-intro">A semi-structured interview that changed what we thought the project was about.</p>
+                            <p class="sprint-intro">Exploring how motion sickness shapes gaming preferences, habits, and social experiences.</p>
                         </div>
                     </header>
 
-                    <div class="sprint-row reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Interview</span>
-                            <h3>Starting with transportation, ending with games</h3>
-                            <p>Our participant is a woman in her late 20s with lifelong motion sickness that worsened after concussions. We began by asking about travel and phone use, since riding in a car with her phone made symptoms worse.</p>
-                            <p>I prepared the interview materials, and Jasmine led the conversation. Open-ended questions revealed that gaming was what she cared about most, so we followed her lead and changed the project’s focus.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> asking about specific games gave better answers than asking about accessibility in general.</p>
+                    <div class="ux-insights-layout reveal-right">
+
+                        <!-- TOP ROW: story left, screenshots right -->
+                        <div class="ux-top">
+
+                            <div class="ux-story">
+                                <p class="ux-eyebrow">Understanding her gaming experience</p>
+                                <h3>Starting with transportation, ending with games</h3>
+                                <p>Our participant experiences lifelong motion sickness, making certain 3D games difficult to play and watch.</p>
+                                <p>Through a semi-structured interview, we explored her gaming habits, motion sickness triggers, existing workarounds, and accessibility preferences. I developed the interview materials, while Jasmine facilitated the conversation.</p>
+                                <aside class="ux-callout">
+                                    <p class="ux-callout-label"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Takeaway</p>
+                                    <p class="ux-callout-text">
+                                        <span class="ux-callout-key">Motion-sensitive players are underserved by game UX design.</span>
+                                    </p>
+                                </aside>
+                            </div>
+
+                            <div class="ux-shots">
+                                <figure class="ux-shot">
+                                    <img src="../images/date-everything/minecraft.png" alt="First-person view in Minecraft of a cherry grove at sunset with two other players nearby" loading="lazy">
+                                    <figcaption>Minecraft: the game she wants to play with the children she babysits.</figcaption>
+                                </figure>
+
+                                <!-- optional: delete this figure if you only want Minecraft -->
+                                <figure class="ux-shot">
+                                    <img src="../images/date-everything/village.jpg" alt="First-person view in Resident Evil Village of a snowy stone cellar with an enemy ahead" loading="lazy">
+                                    <figcaption>An immersive first-person game like this is where camera motion becomes hard to watch.</figcaption>
+                                </figure>
+                            </div>
+
                         </div>
-                        <div class="sprint-visual">
-                            <ul class="finding-list">
-                                <li>
-                                    <strong>She picks games by what her body can tolerate</strong>
-                                    <p>She loves quirky, imaginative games, including Date Everything!, but avoids immersive camera work, and defaults to steadier games like Stardew Valley.</p>
+
+                        <!-- INSIGHTS: full width, 2 x 2 -->
+                        <div class="ux-insights">
+                            <h3 class="ux-insights-title">Key Research Insights</h3>
+                            <ul class="ux-insight-list">
+                                <li class="ux-insight">
+                                    <span class="ux-insight-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h4>Comfort over preference</h4>
+                                        <p>She loves quirky, imaginative games, including Date Everything!, but avoids immersive camera work, and defaults to steadier games like Stardew Valley.</p>
+                                    </div>
                                 </li>
-                                <li>
-                                    <strong>She already makes her own fixes</strong>
-                                    <p>Slower camera speed, a third-person view, less screen movement. But these options are not always available.</p>
+                                <li class="ux-insight">
+                                    <span class="ux-insight-icon"><i class="fa-solid fa-video" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h4>Limited camera control</h4>
+                                        <p>She prefers slower camera movement, third-person perspectives, and wider fields of view, but these options aren't always available.</p>
+                                    </div>
                                 </li>
-                                <li>
-                                    <strong>Settings must be easy to find and remembered</strong>
-                                    <p>Re-adjusting every session takes time away from the game.</p>
+                                <li class="ux-insight">
+                                    <span class="ux-insight-icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h4>Accessibility without friction</h4>
+                                        <p>Comfort settings should be easy to find, customize, and automatically save.</p>
+                                    </div>
                                 </li>
-                                <li>
-                                    <strong>It also affects who she can play with</strong>
-                                    <p>She wants to share games with the children in her life, but camera movement stops her.</p>
+                                <li class="ux-insight">
+                                    <span class="ux-insight-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h4>Missed social experiences</h4>
+                                        <p>She wants to play Minecraft with the children she babysits, but motion sickness limits her participation.</p>
+                                    </div>
                                 </li>
                             </ul>
                         </div>
+
                     </div>
+
                 </section>
 
 
@@ -128,86 +168,121 @@
                     <header class="sprint-head reveal-right">
                         <span class="sprint-num">03</span>
                         <div>
-                            <h2 id="h-codesign">Codesign Session</h2>
-                            <p class="sprint-intro">Our participant helped decide what to build, not just react to it.</p>
+                            <h2 id="h-codesign">Co-Design Session</h2>
+                            <p class="sprint-intro">Our participant co-created wireframes with us, directly shaping our design direction.</p>
                         </div>
                     </header>
 
                     <!-- 3a. Session flow -->
-                    <div class="sprint-row reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">The session</span>
-                            <h3>Four activities, one decision-maker</h3>
-                            <p>We ran a 60-minute session on a shared Miro board.  It moved from her experience, to our ideas, to her own design, and we avoided VR, flashing effects and fast-moving demos that could make her feel unwell.</p>
+                    <div class="cd-layout reveal-right">
+
+                        <div class="cd-story">
+                            <h3 class="cd-title">
+                                <span class="cd-title-icon"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></span>
+                                Putting the Participant in Control
+                            </h3>
+                            <p>We conducted a 60-minute co-design session using Miro, low-fidelity wireframes, and interactive feature cards. Our participant chose Date Everything! as the reference game, ensuring the design reflected a gaming experience meaningful to her.</p>
+                            <p>Through four activities, she evaluated concepts, customized features, and shaped her ideal gaming experience. We used static visuals to accommodate her motion sensitivity.</p>
+                            <p class="cd-note">
+                               <span class="fa-stack" aria-hidden="true">
+                                    <i class="fa-solid fa-video fa-stack-1x"></i>
+                                    <i class="fa-solid fa-ban fa-stack-2x"></i>
+                                </span>
+                                <span>To accommodate her motion sensitivity, we used static visuals instead of fast-moving gameplay.</span>
+                            </p>
                         </div>
-                        <div class="sprint-visual">
-                            <ol class="session-steps">
-                                <li><span><strong>Your gaming experience.</strong> She named what makes games uncomfortable (camera motion that is too quick, strobe lighting, first-person view) and wished she could slow the camera down.</span></li>
-                                <li><span><strong>Explore our ideas.</strong> She reviewed two concept boards, EazyMotion and Cozy Pause, and marked what she liked, would change, and found missing.</span></li>
-                                <li><span><strong>Build your own comfort mode.</strong> She dragged feature cards onto a game screen, added ideas of her own and sketched where the controls should live.</span></li>
-                                <li><span><strong>Your ideal experience.</strong> She picked what to keep, what to change and her top three features.</span></li>
-                            </ol>
-                        </div>
+
+                        <ol class="cd-steps">
+                            <li class="cd-step">
+                                <span class="cd-num">01</span>
+                                <div>
+                                    <h4>Revisit Her Gaming Experience</h4>
+                                    <p>Selected her preferred game and identified motion sickness triggers, existing workarounds, and desired improvements.</p>
+                                </div>
+                            </li>
+                            <li class="cd-step">
+                                <span class="cd-num">02</span>
+                                <div>
+                                    <h4>Explore Design Concepts</h4>
+                                    <p>Evaluated EazyMotion and Cozy Pause, identifying what worked, what was missing, and what needed to change.</p>
+                                </div>
+                            </li>
+                            <li class="cd-step">
+                                <span class="cd-num">03</span>
+                                <div>
+                                    <h4>Build Her Comfort Mode</h4>
+                                    <p>Customized the interface by arranging feature cards, sketching controls, and introducing new ideas.</p>
+                                </div>
+                            </li>
+                            <li class="cd-step">
+                                <span class="cd-num">04</span>
+                                <div>
+                                    <h4>Define Her Ideal Experience</h4>
+                                    <p>Refined her preferred design and prioritized the features that mattered most to her.</p>
+                                </div>
+                            </li>
+                        </ol>
+
                     </div>
 
                     <!-- 3b. Concepts -->
 
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-visual">
-                            <figure class="visual">
+                            <!--<figure class="visual">
                                 <a class="visual-frame light" href="../images/date-everything/codesign/miro-board.png" target="_blank" rel="noopener">
                                     <img src="../images/date-everything/codesign/miro-board.png" alt="Miro board with four stations: your gaming experience, explore our ideas, build your own comfort mode, and your ideal experience">
                                 </a>
-                                <figcaption>The Miro board we used to codesign, with her sticky notes</figcaption>
+                                <figcaption>Co-design activity board guiding our participant from identifying challenges to creating her ideal gaming experience.</figcaption>
                             </figure>
-                        </div>
-                    </div>
+                            -->
 
-                    <div class="sprint-row flip reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Choosing a concept</span>
-                            <h3>She chose EazyMotion</h3>
-                            <p>We offered two ideas and let her pick. She chose motion controls over a rest mode because she doesn’t like to take breaks: she wants to keep playing comfortably, not stop.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> comfort should come from adjustable settings, not interruptions.</p>
-                            <p>[Add one verbatim quote from her when you have it.]</p>
-                        </div>
-                        <div class="sprint-visual">
-                            <div class="concept-pair">
-                                <div class="concept picked">
-                                    <span class="picked-tag"><i class="fa-solid fa-circle-check"></i> Chosen</span>
-                                    <i class="fa-solid fa-camera-rotate"></i>
-                                    <small>Concept 1</small>
-                                    <h4>EazyMotion</h4>
-                                    <p>Game motion controls: camera speed, viewpoint and motion effects the player can adjust.</p>
+                            <div class="cd-concepts reveal-right">
+                                <div class="cd-concepts-head">
+                                    <h3>Concepts She Reviewed</h3>
+                                    <p>Two AI-generated wireframe concepts using Minecraft as an sample game context.</p>
                                 </div>
-                                <div class="concept">
-                                    <i class="fa-solid fa-mug-hot"></i>
-                                    <small>Concept 2</small>
-                                    <h4>Cozy Pause</h4>
-                                    <p>An in-game rest mode that offers a calm break when the player needs one.</p>
+
+                                <div class="cd-concept-grid">
+                                    <figure class="cd-concept is-chosen">
+                                        <a class="cd-concept-frame" href="../images/date-everything/codesign/eazymotion-wireframes.png" target="_blank" rel="noopener" aria-label="Open the EazyMotion wireframes full size">
+                                            <img src="../images/date-everything/codesign/eazymotion-wireframes.png" alt="Four EazyMotion wireframes: a quick access wheel, a collapsible settings panel, an in-game quick controls widget, and an optional stand-in avatar" loading="lazy">
+                                            <span class="cd-concept-zoom"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i> View full size</span>
+                                        </a>
+                                        <figcaption>
+                                            <div class="cd-concept-meta">
+                                                <span class="cd-concept-tag">Concept A</span>
+                                                <span class="cd-chosen"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Chosen by her</span>
+                                            </div>
+                                            <h4>EazyMotion</h4>
+                                            <p>Quick camera and view controls, from a fast wheel to a settings panel and an optional avatar.</p>
+                                        </figcaption>
+                                    </figure>
+
+                                    <figure class="cd-concept">
+                                        <a class="cd-concept-frame" href="../images/date-everything/codesign/cozy-pause-wireframes.png" target="_blank" rel="noopener" aria-label="Open the Cozy Pause wireframes full size">
+                                            <img src="../images/date-everything/codesign/cozy-pause-wireframes.png" alt="Four Cozy Pause wireframes: a trigger button, an active overlay with comfort controls, a quick comfort toolbar, and an optional rest view" loading="lazy">
+                                            <span class="cd-concept-zoom"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i> View full size</span>
+                                        </a>
+                                        <figcaption>
+                                            <span class="cd-concept-tag">Concept B</span>
+                                            <h4>Cozy Pause</h4>
+                                            <p>A pause mode that swaps the game for a calm, low-motion view while she checks her progress.</p>
+                                        </figcaption>
+                                    </figure>
+                                    
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 3c. Sticky notes -->
-
-                    <div class="sprint-row flip reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Concept mockup</span>
-                            <h3>The ghost avatar, shown in the game’s own style</h3>
-                            <p>To make EazyMotion concrete, we mocked up one of its ideas in Date Everything!’s look: a ghost avatar, a semi-transparent version of your character that lets you see yourself in the world, with controls for opacity and camera distance.</p>
-                            <p class="takeaway"><strong>What stuck:</strong> she carried the ghost avatar into her own sticky notes and sketch, and asked for the opacity control.</p>
-                        </div>
-                        <div class="sprint-visual">
-                            <figure class="visual">
-                                <a class="visual-frame" href="../images/date-everything/codesign/ghost-avatar-mockup.png" target="_blank" rel="noopener">
-                                    <img src="../images/date-everything/codesign/ghost-avatar-mockup.png" alt="Mockup of Date Everything! settings: an Accessibility screen with a Show Avatar toggle, avatar opacity at 60% and camera distance, plus the game scene without and with a ghost avatar">
-                                </a>
-                                <figcaption>Mockup we showed her: settings, then the scene without and with a ghost avatar</figcaption>
-                            </figure>
-                        </div>
+                    <div class="cd-choice reveal-right">
+                        <p class="cd-eyebrow">Choosing a concept</p>
+                        <h3>She chose EazyMotion</h3>
+                        <p>We offered two ideas and let her pick. She chose motion controls over a rest mode because she doesn't like to take breaks: <strong>she wants to keep playing comfortably, not stop.</strong></p>
                     </div>
+
+                    <!-- 3c. Sticky notes -->
                     
                     <div class="sprint-row reveal-right">
                         <div class="sprint-text">
@@ -215,7 +290,7 @@
                             <h3>Her features, in her words</h3>
                             <p>On a board titled “Build Your Game Experience,” she wrote the features she likes and marked what mattered most. The ticked and starred notes became our shortlist:</p>
                             <p class="takeaway"><strong>Must-haves:</strong> remember my settings, no flashing or intense lights, no motion blur, keep my screen steady, camera position, and ghost avatar opacity.</p>
-                            <p>Her rest-related notes (“give me a rest,” “take a quick break when needed”) point to a future direction, even though she chose EazyMotion first.</p>
+                            <p>She didn't mark the radial view, so we dropped the quick access wheel. Her rest notes ("give me a rest") point to a later direction.</p>
                         </div>
                         <div class="sprint-visual">
                             <figure class="visual">
@@ -226,6 +301,24 @@
                             </figure>
                         </div>
                     </div>
+
+                    <!-- <div class="sprint-row flip reveal-right">
+                        <div class="sprint-text">
+                            <span class="step">Concept mockup</span>
+                            <h3>The ghost avatar, shown in the game’s own style</h3>
+                            <p>To make EazyMotion concrete, we mocked up one of its ideas in Date Everything!’s look: a ghost avatar, a semi-transparent version of your character that lets you see yourself in the world, with controls for opacity and camera distance.</p>
+                            <p class="takeaway"><strong>What stuck:</strong> she carried the ghost avatar into her own sticky notes and sketch, and asked for the opacity control.</p>
+                        </div>
+                        <div class="sprint-visual">
+                            <figure class="visual">
+                                <a class="visual-frame" href="../images/date-everything/codesign/ghost-avatar-ai-mockup.png" target="_blank" rel="noopener">
+                                    <img src="../images/date-everything/codesign/ghost-avatar-ai-mockup.png" alt="Mockup of Date Everything! settings: an Accessibility screen with a Show Avatar toggle, avatar opacity at 60% and camera distance, plus the game scene without and with a ghost avatar">
+                                </a>
+                                <figcaption>Mockup we showed her: settings, then the scene without and with a ghost avatar</figcaption>
+                            </figure>
+                        </div>
+                    </div> 
+                    -->                   
 
                     <!-- 3d. Sketches -->
                     <div class="sprint-row stack reveal-right">
@@ -238,15 +331,15 @@
                             <div class="sketch-grid">
                                 <figure class="sketch">
                                     <a class="visual-frame" href="../images/date-everything/codesign/sketch-camera.png" target="_blank" rel="noopener"><img src="../images/date-everything/codesign/sketch-camera.png" alt="Sketch of camera speed, POV, camera position, zoom, steady cam and motion blur controls"></a>
-                                    <figcaption><strong>Camera</strong>Speed, POV, position, zoom, steady cam, motion blur</figcaption>
+                                    <figcaption><strong>Camera</strong>Speed, view, position, steady cam</figcaption>
                                 </figure>
                                 <figure class="sketch">
                                     <a class="visual-frame" href="../images/date-everything/codesign/sketch-lighting.png" target="_blank" rel="noopener"><img src="../images/date-everything/codesign/sketch-lighting.png" alt="Sketch of a brightness slider and a strobe lighting removed checkbox"></a>
-                                    <figcaption><strong>Lighting</strong>Brightness and strobe lighting removed</figcaption>
+                                    <figcaption><strong>Lighting</strong>Brightness, no strobe</figcaption>
                                 </figure>
                                 <figure class="sketch">
-                                    <a class="visual-frame" href="../images/date-everything/codesign/sketch-ghost-avatar.png" target="_blank" rel="noopener"><img src="../images/date-everything/codesign/sketch-ghost-avatar.png" alt="Sketch of a ghost avatar toggle, an opacity slider from 20 to 100 and custom avatar options"></a>
-                                    <figcaption><strong>Avatar</strong>Ghost avatar, opacity, custom avatar</figcaption>
+                                    <a class="visual-frame" href="../images/date-everything/codesign/ghost-avatar-mockup.png" target="_blank" rel="noopener"><img src="../images/date-everything/codesign/ghost-avatar-mockup.png" alt="Sketch of a ghost avatar toggle, an opacity slider from 20 to 100 and custom avatar options"></a>
+                                    <figcaption><strong>Avatar</strong>Ghost avatar, opacity</figcaption>
                                 </figure>
                                 <figure class="sketch">
                                     <a class="visual-frame" href="../images/date-everything/codesign/sketch-save.png" target="_blank" rel="noopener"><img src="../images/date-everything/codesign/sketch-save.png" alt="Sketch of a Save my settings confirmation"></a>

@@ -209,7 +209,7 @@
                             <span class="step">Personas</span>
                             <h3>Who we designed for</h3>
                             <p>The interviews gave me two personas. Harry wants something good that fits his budget without the hassle. Zoey overthinks and researches heavily before buying expensive tech. They set the priorities for everything that followed.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> [one sentence on how these two personas shaped your feature priorities].</p>
+                            <p class="takeaway"><strong>Takeaway:</strong> Harry and Zoey showed us which competitor features to keep and improve: a virtual assistant, product filters, reviews and detailed specs, made simpler and easier to trust.</p>
                         </div>
                         <div class="sprint-visual persona-stack">
                             <div class="persona-mini">
@@ -315,7 +315,7 @@
                                 <!-- the gap that Gizmo fills -->
                                 <div class="compare-gap">
                                     <i class="fa-solid fa-robot"></i>
-                                    <p><strong>The gap Gizmo fills:</strong> both stores have a virtual assistant, but neither guides a hesitant shopper to a confident choice. [Edit this line to match your finding.]</p>
+                                    <p><strong>The gap Gizmo fills:</strong> Gizmo guides a hesitant shopper to a confident choice through step-by-step questions and personalized product recommendations.</p>
                                 </div>
                             </div>                            
 
@@ -356,7 +356,7 @@
 
                             <div class="sticky-grid">
                                 <div class="sticky-note blue">
-                                    <div class="icon-wrapper"><img src="../images/doodle-icons/interface/grid.svg" alt="" class="doodle-icon"></div>
+                                <div class="icon-wrapper"><img src="../images/doodle-icons/interface/switch.svg" alt="" class="doodle-icon"></div>
                                     <h4 class="note-title">Compare Side by Side</h4>
                                     <p class="note-content">Pick items and see them next to each other.</p>
                                     <span class="note-author">Opportunity I</span>
@@ -419,7 +419,7 @@
                             <span class="step">Sprint 1 · Structure</span>
                             <h3>Information architecture</h3>
                             <p>Opportunity III called for fewer categories and menus built around core features. I mapped a separate structure for desktop and mobile so each fits how people actually use it. Toggle between them.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> [what changed between desktop and mobile, and why].</p>
+                            <p class="takeaway"><strong>Takeaway:</strong> While the desktop experience supports flexibility and multiple navigation options, the mobile experience prioritizes streamlined and logical shopping journey.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="ia-toggle" role="group" aria-label="Choose information architecture view">
@@ -446,21 +446,22 @@
                         <div class="sprint-text">
                             <span class="step">Sprint 2 · Sketching</span>
                             <h3>Wireframes</h3>
-                            <p>[What did you sketch first, and what did you decide to drop? Two or three sentences on how the mobile and desktop sketches differ.]</p>
+                            <p>I first sketched a comparison tray, where shoppers add several products and ask the AI to compare them. <strong>Midway through, we found Amazon had already released something similar, so we dropped it.</strong> We put that effort into Gizmo's shopping wizard instead, where the assistant offers options that help people figure out what they need before they pick a product. You can still see the tray in the Category sketch.</p>
+                            <p class="takeaway"><strong>Takeaway:</strong> when a competitor shipped our idea, we moved to the problem they don't solve: guiding shoppers who don't yet know what they need.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="visual-pair">
-                                <figure class="visual">
-                                    <a class="visual-frame" href="../images/techtronics/ideation/mobile-wireframe.png" target="_blank" rel="noopener">
-                                        <img src="../images/techtronics/ideation/mobile-wireframe.png" alt="Mobile wireframe sketches">
-                                    </a>
-                                    <figcaption>Mobile</figcaption>
-                                </figure>
                                 <figure class="visual">
                                     <a class="visual-frame" href="../images/techtronics/ideation/desktop-wireframe.png" target="_blank" rel="noopener">
                                         <img src="../images/techtronics/ideation/desktop-wireframe.png" alt="Desktop wireframe sketches">
                                     </a>
                                     <figcaption>Desktop</figcaption>
+                                </figure>
+                                <figure class="visual">
+                                    <a class="visual-frame" href="../images/techtronics/ideation/mobile-wireframe.png" target="_blank" rel="noopener">
+                                        <img src="../images/techtronics/ideation/mobile-wireframe.png" alt="Mobile wireframe sketches">
+                                    </a>
+                                    <figcaption>Mobile</figcaption>
                                 </figure>
                             </div>
                         </div>
@@ -471,7 +472,7 @@
                         <div class="sprint-text">
                             <span class="step">Sprint 3 · Design system</span>
                             <h3>A calm palette with rules</h3>
-                            <p><p>We started from a base palette generated with Coolors, then picked a primary, an accent and dark neutrals for the interface. Greens and teals carry the brand and the Gizmo assistant, and the dark browns handle text and depth.</p></p>
+                            <p>We started from a base palette generated with Coolors, then picked a primary, an accent and dark neutrals for the interface. Greens and teals carry the brand and the Gizmo assistant, and the dark browns handle text and depth.</p>
                             <p class="takeaway"><strong>Takeaway:</strong> teal buttons need dark text, not white, because white on teal falls below the 4.5:1 contrast minimum.</p>
                         </div>
                         <div class="sprint-visual">
@@ -507,40 +508,41 @@
                             </figure>
                         </div>
                     </div>
-                    <!-- 3d. First prototype  (text on top, 3 phones underneath) -->
+
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
                             <span class="step">Sprint 3 · First prototype</span>
                             <h3>First high-fidelity pass</h3>
-                            <p>I used Visily to turn my hand-drawn wireframes into the first high-fidelity prototype, then refined it in Figma using the design system. It covers three screens: the dashboard, Gizmo's guided shopping, and the product catalogue. This is the version we put in front of users.</p>
-                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a phone to see the full screen.</p>
+                                <p>I used Visily to turn my hand-drawn wireframes into the first high-fidelity prototype, then refined it in Figma using the design system. It covers three screens: the dashboard, Gizmo's guided shopping, and the product catalogue. This is the version we put in front of users.</p>
+                                <p class="tool-note"><i class="fa-solid fa-circle-info"></i> Visily has since been taken down, so the original generated files are no longer available.</p>
+                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a screen to see the full page.</p>
                         </div>
                         <div class="sprint-visual">
-                            <div class="device-row">
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/first-prototype/home-screen.png" alt="First prototype: home screen" class="long-screen-img">
+                            <div class="laptop-grid three">
+                                <div class="laptop-frame-card">
+                                    <div class="laptop-mockup-wrapper">
+                                        <div class="laptop-screen-viewport">
+                                            <img src="../images/techtronics/desktop-first-prototype/home-screen.png" alt="First prototype: desktop home screen" class="laptop-long-screen-img">
                                         </div>
+                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
                                     <div class="frame-meta"><h3>Main Dashboard</h3></div>
                                 </div>
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/first-prototype/gizmo-screen.png" alt="First prototype: Gizmo guided shopping" class="long-screen-img">
+                                <div class="laptop-frame-card">
+                                    <div class="laptop-mockup-wrapper">
+                                        <div class="laptop-screen-viewport">
+                                            <img src="../images/techtronics/desktop-first-prototype/gizmo-screen.png" alt="First prototype: desktop Gizmo guided shopping" class="laptop-long-screen-img">
                                         </div>
+                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
                                     <div class="frame-meta"><h3>Guided Shopping</h3></div>
                                 </div>
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/first-prototype/product-catalogue.png" alt="First prototype: product catalogue" class="long-screen-img">
+                                <div class="laptop-frame-card">
+                                    <div class="laptop-mockup-wrapper">
+                                        <div class="laptop-screen-viewport">
+                                            <img src="../images/techtronics/desktop-first-prototype/product-catalogue.png" alt="First prototype: desktop product catalogue" class="laptop-long-screen-img">
                                         </div>
+                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
                                     <div class="frame-meta"><h3>Product Catalogue</h3></div>
                                 </div>
@@ -650,7 +652,7 @@
                         <div class="sprint-text">
                             <span class="step">Sprint 5 · Iteration</span>
                             <h3>Before and after</h3>
-                            <p>The pop-up gives the homepage a clear starting point, and image-based answers make Gizmo's questions faster to scan. [Add what you noticed in the second round, if you retested.]</p>
+                            <p>The pop-up gives the homepage a clear starting point, and image-based answers make Gizmo's questions faster to scan.</p>
                         </div>
                         <div class="sprint-visual ba-stack">
                             <div class="ba-pair">
@@ -684,8 +686,7 @@
                         <span class="sprint-num">05</span>
                         <div>
                             <h2 id="h-final">Final Solution</h2>
-                            <p class="sprint-intro">The refined design for mobile and desktop, with Gizmo at the center.</p>
-                        </div>
+                            <p class="sprint-intro">The refined design for desktop and mobile, with Gizmo at the center.</p>                        </div>
                     </header>
 
                     <!-- 5a. Principles  (text on top, 3 boxes) -->
@@ -711,56 +712,6 @@
                                     <i class="fa-solid fa-eye principle-icon"></i>
                                     <h3>Inclusive</h3>
                                     <p>WCAG 2.1 compliant interface</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 5b. Mobile  (text on top, 4 phones) -->
-                    <div class="sprint-row stack reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Mobile</span>
-                            <h3>Mobile experience</h3>
-                            <p>[Walk through the mobile journey in three sentences: how someone lands, answers Gizmo's questions, and checks out.]</p>
-                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a phone to see the full screen.</p>
-                        </div>
-                        <div class="sprint-visual">
-                            <div class="device-row">
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/final-prototype/Popup.png" alt="Final mobile: main dashboard" class="long-screen-img">
-                                        </div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Main Dashboard</h3></div>
-                                </div>
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/final-prototype/Gizmo - Guided Shopping Step 1.png" alt="Final mobile: guided shopping" class="long-screen-img">
-                                        </div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Guided Shopping</h3></div>
-                                </div>
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/final-prototype/Gizmo - Personalized Recommendations.png" alt="Final mobile: personalized recommendations" class="long-screen-img">
-                                        </div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Recommendations</h3></div>
-                                </div>
-                                <div class="mobile-frame-card">
-                                    <div class="iphone-mockup-wrapper">
-                                        <div class="iphone-camera-notch"></div>
-                                        <div class="iphone-scroll-viewport">
-                                            <img src="../images/techtronics/final-prototype/Gizmo Express Checkout.png" alt="Final mobile: express checkout" class="long-screen-img">
-                                        </div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Express Checkout</h3></div>
                                 </div>
                             </div>
                         </div>
@@ -809,6 +760,56 @@
                                             <img src="../images/techtronics/desktop-final-prototype/Gizmo Express Checkout.png" alt="Final desktop: express checkout" class="laptop-long-screen-img">
                                         </div>
                                         <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
+                                    </div>
+                                    <div class="frame-meta"><h3>Express Checkout</h3></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5b. Mobile  (text on top, 4 phones) -->
+                    <div class="sprint-row stack reveal-right">
+                        <div class="sprint-text">
+                            <span class="step">Mobile</span>
+                            <h3>Mobile experience</h3>
+                            <p>[Walk through the mobile journey in three sentences: how someone lands, answers Gizmo's questions, and checks out.]</p>
+                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a phone to see the full screen.</p>
+                        </div>
+                        <div class="sprint-visual">
+                            <div class="device-row">
+                                <div class="mobile-frame-card">
+                                    <div class="iphone-mockup-wrapper">
+                                        <div class="iphone-camera-notch"></div>
+                                        <div class="iphone-scroll-viewport">
+                                            <img src="../images/techtronics/final-prototype/Popup.png" alt="Final mobile: main dashboard" class="long-screen-img">
+                                        </div>
+                                    </div>
+                                    <div class="frame-meta"><h3>Main Dashboard</h3></div>
+                                </div>
+                                <div class="mobile-frame-card">
+                                    <div class="iphone-mockup-wrapper">
+                                        <div class="iphone-camera-notch"></div>
+                                        <div class="iphone-scroll-viewport">
+                                            <img src="../images/techtronics/final-prototype/Gizmo - Guided Shopping Step 1.png" alt="Final mobile: guided shopping" class="long-screen-img">
+                                        </div>
+                                    </div>
+                                    <div class="frame-meta"><h3>Guided Shopping</h3></div>
+                                </div>
+                                <div class="mobile-frame-card">
+                                    <div class="iphone-mockup-wrapper">
+                                        <div class="iphone-camera-notch"></div>
+                                        <div class="iphone-scroll-viewport">
+                                            <img src="../images/techtronics/final-prototype/Gizmo - Personalized Recommendations.png" alt="Final mobile: personalized recommendations" class="long-screen-img">
+                                        </div>
+                                    </div>
+                                    <div class="frame-meta"><h3>Recommendations</h3></div>
+                                </div>
+                                <div class="mobile-frame-card">
+                                    <div class="iphone-mockup-wrapper">
+                                        <div class="iphone-camera-notch"></div>
+                                        <div class="iphone-scroll-viewport">
+                                            <img src="../images/techtronics/final-prototype/Gizmo Express Checkout.png" alt="Final mobile: express checkout" class="long-screen-img">
+                                        </div>
                                     </div>
                                     <div class="frame-meta"><h3>Express Checkout</h3></div>
                                 </div>

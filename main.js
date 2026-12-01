@@ -438,111 +438,140 @@ document.addEventListener('DOMContentLoaded', () => {
     start();
 })();
 
-/* ===== FEATURED PROJECTS CAROUSEL (HOME PAGE) ===== */
+/* ===== FEATURED PROJECTS: TWO HOLOGRAPHIC RINGS (HOME PAGE) ===== */
 
 (function () {
-    var stage = document.querySelector('.proj-stage');
-    if (!stage) return;
-
-    var ring = stage.querySelector('.proj-ring');
-    var cards = [].slice.call(stage.querySelectorAll('.project-card-link'));
-    var controls = document.querySelector('.proj-controls');
-    if (!ring || !cards.length || !controls) return;
-
-    var dots = [].slice.call(controls.querySelectorAll('.proj-dot'));
-    var prevBtn = document.getElementById('proj-prev');
-    var nextBtn = document.getElementById('proj-next');
-    var playBtn = document.getElementById('proj-play');
-    var counter = document.getElementById('proj-count');
-
-    var count = cards.length;
-    var index = 0;
-    var timer = null;
-    var visible = true;
-    var userPaused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    stage.style.setProperty('--step', (360 / count) + 'deg');
-    cards.forEach(function (c, i) { c.style.setProperty('--n', i); });
+    var groups = [].slice.call(document.querySelectorAll('[data-ring]'));
+    if (!groups.length) return;
 
     function mod(n, m) { return ((n % m) + m) % m; }
 
-    function render() {
-        ring.style.setProperty('--turn', index);
-        var cur = mod(index, count);
-        cards.forEach(function (c, i) {
-            c.setAttribute('data-pos', mod(i - index, count));
+    groups.forEach(function (group) {
+        var stage = group.querySelector('.proj-stage');
+        var ring = group.querySelector('.proj-ring');
+        var cards = [].slice.call(group.querySelectorAll('.project-card-link'));
+        var dotsBox = group.querySelector('.proj-dots');
+        var prevBtn = group.querySelector('[data-act="prev"]');
+        var nextBtn = group.querySelector('[data-act="next"]');
+        var playBtn = group.querySelector('[data-act="play"]');
+        var counter = group.querySelector('.proj-count');
+        if (!stage || !ring || !cards.length || !dotsBox) return;
+
+        var count = cards.length;
+        var interval = parseInt(group.getAttribute('data-interval'), 10) || 5000;
+        var delay = parseInt(group.getAttribute('data-delay'), 10) || 0;   // staggers the two rings
+        var index = 0;
+        var timer = null;
+        var delayTimer = null;
+        var visible = true;
+        var userPaused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        var pair = count === 2;   // two cards: ease between them instead of spinning
+        ring.style.setProperty('--step', (pair ? 58 : 360 / count) + 'deg');
+        cards.forEach(function (c, i) { c.style.setProperty('--n', i); });
+
+        // build the dots for however many cards this ring has
+        var dots = cards.map(function (_, i) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'proj-dot';
+            b.setAttribute('aria-label', 'Show project ' + (i + 1));
+            b.addEventListener('click', function () { goTo(i); restart(); });
+            dotsBox.appendChild(b);
+            return b;
         });
-        dots.forEach(function (d, i) {
-            d.setAttribute('aria-current', i === cur ? 'true' : 'false');
-        });
-        if (counter) counter.textContent = (cur + 1) + ' / ' + count;
-    }
 
-    function go(d) { index += d; render(); }
-
-    function goTo(target) {
-        var d = mod(target - index + count / 2, count) - count / 2;
-        go(Math.round(d));
-    }
-
-    function start() {
-        if (userPaused || !visible || timer) return;
-        timer = setInterval(function () { go(1); }, 6000);
-    }
-    function stop() {
-        clearInterval(timer);
-        timer = null;
-    }
-
-    function updatePlayUi() {
-        if (!playBtn) return;
-        playBtn.setAttribute('aria-label', userPaused ? 'Play rotation' : 'Pause rotation');
-        var ic = playBtn.querySelector('i');
-        if (ic) {
-            ic.classList.toggle('fa-pause', !userPaused);
-            ic.classList.toggle('fa-play', userPaused);
+        function render() {
+            ring.style.setProperty('--turn', index);
+            var cur = mod(index, count);
+            cards.forEach(function (c, i) {
+                c.setAttribute('data-pos', mod(i - index, count));
+            });
+            dots.forEach(function (d, i) {
+                d.setAttribute('aria-current', i === cur ? 'true' : 'false');
+            });
+            if (counter) counter.textContent = (cur + 1) + ' / ' + count;
         }
-    }
 
-    if (prevBtn) prevBtn.addEventListener('click', function () { go(-1); stop(); start(); });
-    if (nextBtn) nextBtn.addEventListener('click', function () { go(1); stop(); start(); });
-    dots.forEach(function (d, i) {
-        d.addEventListener('click', function () { goTo(i); stop(); start(); });
-    });
-    if (playBtn) {
-        playBtn.addEventListener('click', function () {
-            userPaused = !userPaused;
-            updatePlayUi();
-            if (userPaused) stop(); else start();
-        });
-    }
+        function go(d) {
+            index = pair ? (mod(index, 2) === 0 ? 1 : 0) : index + d;
+            render();
+        }
 
-    // clicking a side card brings it to the front instead of opening it
-    cards.forEach(function (c, i) {
-        c.addEventListener('click', function (e) {
-            if (c.getAttribute('data-pos') !== '0') {
-                e.preventDefault();
-                goTo(i);
-                stop(); start();
+        function goTo(target) {
+            if (pair) { index = target; render(); return; }
+            // shortest way round the ring
+            var d = mod(target - index, count);
+            if (d > count / 2) d -= count;
+            go(d);
+}
+
+        function stop() {
+            clearInterval(timer);
+            timer = null;
+            clearTimeout(delayTimer);
+            delayTimer = null;
+        }
+
+        function start(wait) {
+            if (userPaused || !visible || timer || delayTimer) return;
+            delayTimer = setTimeout(function () {
+                delayTimer = null;
+                timer = setInterval(function () { go(1); }, interval);
+            }, wait || 0);
+        }
+
+        function restart() { stop(); start(); }
+
+        function updatePlayUi() {
+            if (!playBtn) return;
+            playBtn.setAttribute('aria-label', userPaused ? 'Start automatic rotation' : 'Pause automatic rotation');
+            var ic = playBtn.querySelector('i');
+            if (ic) {
+                ic.classList.toggle('fa-pause', !userPaused);
+                ic.classList.toggle('fa-play', userPaused);
             }
+        }
+
+        if (prevBtn) prevBtn.addEventListener('click', function () { go(-1); restart(); });
+        if (nextBtn) nextBtn.addEventListener('click', function () { go(1); restart(); });
+
+        if (playBtn) {
+            playBtn.addEventListener('click', function () {
+                userPaused = !userPaused;
+                updatePlayUi();
+                if (userPaused) stop(); else start();
+            });
+        }
+
+        // clicking a side card brings it to the front instead of opening it
+        cards.forEach(function (c, i) {
+            c.addEventListener('click', function (e) {
+                if (c.getAttribute('data-pos') !== '0') {
+                    e.preventDefault();
+                    goTo(i);
+                    restart();
+                }
+            });
         });
+
+        // pause while the pointer or keyboard focus is on this ring
+        stage.addEventListener('mouseenter', stop);
+        stage.addEventListener('mouseleave', function () { start(); });
+        group.addEventListener('focusin', stop);
+        group.addEventListener('focusout', function () { start(); });
+
+        // only rotate while on screen
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+                visible = entries[0].isIntersecting;
+                if (visible) start(delay); else stop();
+            }, { threshold: 0.2 }).observe(stage);
+        }
+
+        updatePlayUi();
+        render();
     });
-
-    stage.addEventListener('mouseenter', stop);
-    stage.addEventListener('mouseleave', start);
-    stage.addEventListener('focusin', stop);
-    stage.addEventListener('focusout', start);
-
-    if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-            visible = entries[0].isIntersecting;
-            if (visible) start(); else stop();
-        }, { threshold: 0.2 }).observe(stage);
-    }
-
-    updatePlayUi();
-    render();
-    start();
 })();
 
 // Hero title: domino hop
@@ -602,3 +631,4 @@ document.addEventListener('DOMContentLoaded', () => {
     title.addEventListener('mouseenter', play);
     setTimeout(play, 900);   // wait for the hero to finish sliding in
 })();
+

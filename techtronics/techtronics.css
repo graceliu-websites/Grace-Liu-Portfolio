@@ -1352,3 +1352,113 @@ body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaptio
 .rule-chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; list-style:none; }
 .rule-chips li { padding:6px 14px; font-size:13px; color: var(--text-light); background: rgba(79,209,217,.08); border:1px solid rgba(79,209,217,.3); border-radius:999px; }
 .rule-chips strong { margin-right:4px; color: var(--accent); }
+
+/* ---- comparison table: no middle gap, larger text ---- */
+.compare .compare-vs { display: none; }
+.compare .compare-row { grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1fr); }
+.compare .compare-row > :nth-child(4) { border-left: 1px solid var(--line); }
+
+.compare .compare-label { padding: 24px 18px; font-size: 13.5px; }
+.compare .compare-cell { padding: 24px 28px; }
+.compare .chips li { padding: 7px 14px; font-size: 15px; }
+.compare .ticks { gap: 10px; }
+.compare .ticks li { padding-left: 26px; font-size: 16px; line-height: 1.45; }
+.compare .compare-head strong { font-size: 24px; }
+.compare .compare-head small { font-size: 14px; }
+.compare .compare-gap p { font-size: 16px; }
+
+/* the VS badge now sits on the divider between the two stores */
+.compare .compare-head { position: relative; }
+.compare .compare-head::after {
+    content: "VS";
+    position: absolute;
+    top: 60px;
+    left: calc(160px + (100% - 160px) / 2);
+    transform: translate(-50%, -50%);
+    padding: 8px 10px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #0b0f17;
+    background: var(--accent);
+    border-radius: 999px;
+}
+
+@media (max-width: 700px) {
+    .compare .compare-row { grid-template-columns: 1fr; }
+    .compare .compare-head { grid-template-columns: 1fr 1fr; }
+    .compare .compare-head::after { display: none; }
+    .compare .compare-row:not(.compare-head) > :nth-child(4) { border-left: 0; }
+    .compare .compare-cell { padding: 16px 18px; }
+}
+
+.sprint-text p strong { color: #ffffff; font-weight: 600; }
+.sprint-text .key {
+    color: #ffffff;
+    font-weight: 600;
+    background: linear-gradient(transparent 55%, rgba(79, 209, 217, 0.35) 55% 92%, transparent 92%);
+    border-radius: 3px;
+}
+
+/* ---- spacing scale: 8 / 16 / 24 / 32 / 48 / 64 / 80 / 128 ---- */
+:root { --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 80px; --s8: 128px; }
+
+/* hero */
+.project-hero { gap: var(--s5); padding-top: var(--s7); padding-bottom: var(--s6); }
+
+/* page structure */
+.case-body { gap: var(--s8); }
+.sprint { gap: var(--s7); }
+.sprint-head { padding-bottom: var(--s4); gap: var(--s3); }
+.sprint-row { gap: var(--s6); }
+.sprint-row.stack { gap: var(--s5); }
+
+/* text blocks */
+.sprint-text .step { margin-bottom: var(--s2); }
+.sprint-text h3 { margin-bottom: var(--s3); }
+.sprint-text p { margin-bottom: var(--s3); font-size: 16px; line-height: 1.8; }
+.sprint-text .takeaway { padding: var(--s1) 0 var(--s1) var(--s3); margin-top: var(--s1); }
+.stat-chips, .rule-chips { gap: 12px; margin-bottom: var(--s3); }
+.findings li { margin-bottom: var(--s2); }
+
+/* cards, notes, figures */
+.overview-grid { gap: var(--s4); }
+.overview-card { padding: var(--s4) var(--s3); }
+.sticky-grid { gap: var(--s4); }
+.sticky-note { padding: var(--s3); }
+.visual-pair, .ba-pair { gap: var(--s3); }
+.ba-stack { gap: var(--s4); }
+.visual figcaption { margin-top: var(--s2); }
+.persona-stack, .tester-list { gap: var(--s3); }
+.persona-mini { padding: var(--s3); gap: var(--s3); }
+.tester { padding: 20px var(--s3); }
+.principle-row { gap: var(--s3); }
+.principle-box { padding: var(--s4) var(--s3); }
+.palette { gap: var(--s2); }
+
+/* collapsible evidence */
+.evidence { margin-top: var(--s4); }
+.evidence summary { padding: 18px var(--s3); }
+.evidence > .visual-frame { margin: 0 var(--s3) var(--s3); }
+.shot-group { padding: 0 var(--s3) var(--s3); }
+
+/* comparison table note */
+.compare .compare-gap { padding: var(--s3) 28px; }
+
+/* devices */
+.device-row { gap: var(--s5) var(--s5); }
+.laptop-grid { gap: var(--s6); }
+
+@media (max-width: 860px) {
+    .case-body { gap: var(--s7); }
+    .sprint { gap: var(--s6); }
+    .sprint-row, .sprint-row.flip, .sprint-row.stack { gap: var(--s4); }
+}
+
+.sprint-text p.tool-note {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-light, #9aa0ad);
+    margin-bottom: var(--s3, 24px);
+}
+.sprint-text p.tool-note i { margin-right: 6px; color: #4fd1d9; }

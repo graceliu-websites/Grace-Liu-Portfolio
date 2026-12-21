@@ -20,6 +20,17 @@ document.addEventListener('DOMContentLoaded', () => {
         openBtn.addEventListener('click', toggleSidebar);
     }
 
+    // Start with the sidebar closed (no slide-out animation on page load)
+    if (sidebarContainer) {
+        const noAnim = [sidebarContainer, content].filter(Boolean);
+        noAnim.forEach(el => (el.style.transition = 'none'));
+        sidebarContainer.classList.add('collapsed');
+        if (content) content.classList.add('expanded');
+        if (openBtn) openBtn.classList.remove('hidden');
+        void sidebarContainer.offsetWidth; // flush styles
+        noAnim.forEach(el => (el.style.transition = ''));
+    }
+
     if (sidebarContainer) {
         fetch(SITE_ROOT + 'sidebar.html')
             .then(res => {
@@ -632,3 +643,34 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(play, 900);   // wait for the hero to finish sliding in
 })();
 
+/* ---- project pager: the one list of projects. Edit order / names here only. ---- */
+(function () {
+    const PROJECTS = [
+        { id: 'treasora',        name: 'Treasora',                href: '../treasora/treasora.html' },
+        { id: 'date-everything', name: 'Date Everything',         href: '../date-everything/date-everything.html' },
+        { id: 'techtronics',     name: 'Techtronics',             href: '../techtronics/techtronics.html' },
+        { id: 'shellfund',       name: 'ShellFund',               href: '../shellfund/shellfund.html' },
+        { id: 'simulator',       name: "Ben & Jerry's Simulator", href: '../simulator/simulator.html' }
+    ];
+
+    function build() {
+        const nav = document.querySelector('.project-pager');
+        if (!nav) return;
+        const i = PROJECTS.findIndex(p => p.id === nav.dataset.current);
+        if (i < 0) return;
+        const n = PROJECTS.length;
+        const prev = PROJECTS[(i - 1 + n) % n];
+        const next = PROJECTS[(i + 1) % n];
+        nav.setAttribute('aria-label', 'More projects');
+        nav.innerHTML =
+            `<a class="pager-arrow" href="${prev.href}" aria-label="Previous project: ${prev.name}"><i class="fa-solid fa-arrow-left"></i></a>` +
+            `<ul class="pager-dots">` +
+            PROJECTS.map(p =>
+                `<li><a class="pager-dot${p.id === nav.dataset.current ? ' is-current' : ''}" href="${p.href}" data-name="${p.name}" aria-label="${p.name}"${p.id === nav.dataset.current ? ' aria-current="page"' : ''}></a></li>`
+            ).join('') +
+            `</ul>` +
+            `<a class="pager-arrow" href="${next.href}" aria-label="Next project: ${next.name}"><i class="fa-solid fa-arrow-right"></i></a>`;
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
+    else build();
+})();

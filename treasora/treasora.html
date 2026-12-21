@@ -20,329 +20,235 @@
     <div class="container">
         <aside class="sidebar" id="sidebar-container"></aside>
 
-        <main class="content tre">
+    <main class="content tre">
 
-            <!-- HERO -->
-            <section class="tre-hero reveal-right">
-                <span class="tre-badge">Client Capstone · In Progress</span>
-                <h1>Treasora: <span class="accent">Interagency Agreement Module</span></h1>
-                <p class="tre-lede">
-                    PFF, LLC is a Maryland consulting and technology firm with more than ten years in government financial systems.
-                    Its product, Treasora, is an AI-assisted budgeting tool for agencies, nonprofits and small businesses, including
-                    teams working on emergency response. Our team is designing a new module that lets these organizations create,
-                    track and approve agreements with each other in one place, on web and mobile.
-                </p>
+        <!-- HERO -->
+        <section class="tre-hero reveal-right">
+            <p class="tre-badge">Client capstone · In progress</p>
 
-                <div class="meta-group">
-                    <div class="meta-item"><span class="meta-label">MY ROLE</span><strong class="meta-value">UX Researcher &amp; Designer</strong></div>
-                    <div class="meta-item"><span class="meta-label">CLIENT</span><strong class="meta-value">PFF, LLC</strong></div>
-                    <div class="meta-item"><span class="meta-label">PROGRAM</span><strong class="meta-value">UMD iConsultancy capstone</strong></div>
-                    <div class="meta-item"><span class="meta-label">TIMELINE</span><strong class="meta-value">Sep 2026 – May 2027</strong></div>
-                    <div class="meta-item"><span class="meta-label">TOOLS</span><strong class="meta-value">Notion, FigJam, Claude</strong></div>
-                </div>
+            <img class="tre-piggy" src="../images/treasora/piggy-bank.png" alt="Illustration of a piggy bank with coins dropping in">
 
+            <h1>Treasora: <span class="accent">Interagency Agreement Module</span></h1>
+            <p class="tre-lede">PFF, LLC builds Treasora, an AI-assisted budgeting tool for agencies, nonprofits and small businesses. Our team is designing a module where agencies create, track and approve agreements with each other in one place, on web and mobile.</p>
 
-                <div class="tre-progress" aria-label="Project progress">
-                    <p class="tre-progress-title"><span class="live" aria-hidden="true"></span>Where we are</p>
-                    <ol>
-                        <li class="done"><span class="dot"></span><strong>Research</strong><small>Domain and users</small></li>
-                        <li class="done"><span class="dot"></span><strong>Interviews</strong><small>9 of 9 complete</small></li>
-                        <li class="done"><span class="dot"></span><strong>Wireframes</strong><small>First round</small></li>
-                        <li class="now"><span class="dot"></span><strong>Prototype</strong><small>In progress</small></li>
-                        <li><span class="dot"></span><strong>Final designs</strong><small>May 2027</small></li>
-                    </ol>
-                </div>
-            </section>
+            <ul class="meta-group">
+                <li class="meta-item"><span class="meta-label">My role</span><strong class="meta-value">UX Researcher &amp; Designer</strong></li>
+                <li class="meta-item"><span class="meta-label">Client</span><strong class="meta-value">PFF, LLC</strong></li>
+                <li class="meta-item"><span class="meta-label">Program</span><strong class="meta-value">UMD iConsultancy</strong></li>
+                <li class="meta-item"><span class="meta-label">Timeline</span><strong class="meta-value">Sep 2026 – May 2027</strong></li>
+                <li class="meta-item"><span class="meta-label">Tools</span><strong class="meta-value">Notion, FigJam, Claude</strong></li>
+            </ul>
 
-            <!-- OVERVIEW: PROBLEM, GOAL, AI -->
-            <section class="tre-section reveal-right" aria-labelledby="tre-problem">
-                <p class="tre-eyebrow">The project</p>
-                <h2 id="tre-problem">One place to manage, track and monitor agreements between agencies.</h2>
-
-                <div class="tre-cols">
-                    <div class="tre-pair natural">
-                        <figure class="tre-figure" data-slot="Add: InCEP record screen (blur names)">
-                            <img src="../images/treasora/incep-register.png" alt="InCEP commitment register screen for an interagency agreement, with long stacked sections for document information, routing, HCAS record and additional fields" onerror="this.closest('figure').classList.add('empty')">
-                            <figcaption>One agreement in InCEP: a long page of stacked sections</figcaption>
-                        </figure>
-                        <figure class="tre-figure" data-slot="Add: InCEP spend plan screen (blur names)">
-                            <img src="../images/treasora/incep-spend-plan.png" alt="InCEP spend plan detail screen with allocation and commitment register tables and a pop-up showing a funded request" onerror="this.closest('figure').classList.add('empty')">
-                            <figcaption>Funding details sit on a different screen again</figcaption>
-                        </figure>
-                    </div>
-                    <div>
-                        <p>
-                            When one agency pays another for work, the agreement is spread across Forms 7600A and 7600B,
-                            G-Invoicing and InCEP. Treasora can't track it, so teams stitch the process together by hand.
-                            As emergency response shifts to the states, more agencies need a better way.
-                        </p>
-                        <p>
-                            Our module lets them manage, track and monitor each agreement in one place. AI reads the uploaded forms, flags
-                            missing or wrong fields and suggests fixes, so the question is how much help is useful, and when a person should decide.
-                        </p>
-                    </div>
-                </div>
-
-                <ol class="tre-flow" aria-label="Agreement lifecycle">
-                    <li>Request</li>
-                    <li>7600A: general terms</li>
-                    <li>7600B: work, funding, dates</li>
-                    <li>Approval</li>
-                    <li>Monitoring</li>
-                    <li>Amendments</li>
-                    <li>Closeout</li>
+            <div class="tre-progress" aria-label="Project progress">
+                <p class="tre-progress-title"><span class="live" aria-hidden="true"></span>Where we are</p>
+                <ol>
+                    <li class="done"><span class="dot"></span><strong>Research</strong><small>Domain</small></li>
+                    <li class="done"><span class="dot"></span><strong>Interviews</strong><small>9 of 9 complete</small></li>
+                    <li class="done"><span class="dot"></span><strong>Synthesis</strong><small>Themes found</small></li>
+                    <li class="done"><span class="dot"></span><strong>Info architecture</strong><small>First draft</small></li>
+                    <li class="now"><span class="dot"></span><strong>Wireframes</strong><small>Up next</small></li>
+                    <li><span class="dot"></span><strong>Prototype</strong><small>Jan–Mar</small></li>
                 </ol>
+            </div>
+        </section>
 
-                <p class="tre-callout">Our direction: AI explains where its suggestions come from, and a person makes the final call.</p>
-            </section>
+        <!-- THE PROJECT -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-problem">
+            <header class="tre-head">
+                <p class="tre-eyebrow">The project</p>
+                <h2 id="tre-problem">One place to manage agreements between agencies</h2>
+                <p>When one agency pays another for work, the agreement is spread across Forms 7600A and 7600B, G-Invoicing and InCEP, so teams stitch the process together by hand. Our module lets them manage, track and monitor each agreement in one place. We are exploring AI-assisted extraction, pre-filled fields and discrepancy detection, with users verifying the financial details.</p>
+            </header>
 
-            <!-- DELIVERABLES -->
-            <section class="tre-section tre-end reveal-right" aria-labelledby="tre-deliver">
-                <div>
-                    <p class="tre-eyebrow">Planned handoff</p>
-                    <h2 id="tre-deliver">What we will deliver</h2>
-                    <ul class="tre-list">
-                        <li>Market research and competitive analysis</li>
-                        <li>Design concepts and high-level designs</li>
-                        <li>Results of user research and testing</li>
-                        <li>Interactive design recommendations</li>
-                        <li>Web and mobile prototypes</li>
-                        <li>Final report with recommendations</li>
-                    </ul>
-                </div>
-            </section>
+            <ol class="tre-flow" aria-label="Agreement lifecycle">
+                <li>Request</li>
+                <li>Form 7600A</li>
+                <li>Form 7600B</li>
+                <li>Approval</li>
+                <li>Monitoring</li>
+                <li>Amendments</li>
+                <li>Closeout</li>
+            </ol>
 
-            <!-- PROCESS -->
-            <section class="tre-section reveal-right" aria-labelledby="tre-process">
+            <p class="tre-callout">Our direction: AI explains where its suggestions come from, and a person makes the final call.</p>
+        </section>
+
+        <!-- MY PROCESS -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-process">
+            <header class="tre-head">
                 <p class="tre-eyebrow">My process</p>
                 <h2 id="tre-process">Five sprints, from learning the domain to handoff</h2>
+            </header>
 
-                <figure class="tre-figure tre-roadmap">
-                    <img src="../images/treasora/project-roadmap.svg" alt="Project roadmap from September to May: Understand in September and October, Ideate in November and early December, winter break from mid-December to January, Prototype from late January to mid-March, Validate from mid-March to April, and Present in early May.">
+            <figure class="tre-figure tre-roadmap">
+                <img src="../images/treasora/project-roadmap.svg" alt="Project roadmap from September to May: Understand in September and October, Ideate in November and early December, winter break from mid-December to January, Prototype from late January to mid-March, Validate from mid-March to April, and Present in early May.">
+            </figure>
+        </section>
+
+        <!-- SPRINT 1 -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-s1">
+            <header class="tre-head">
+                <p class="tre-eyebrow">Sprint 1 · <span class="tre-st done">Done</span></p>
+                <h2 id="tre-s1">Learn the domain</h2>
+                <p>We met PFF's CEO and design systems team, studied the two forms, G-Invoicing and InCEP, and compared six existing tools.</p>
+            </header>
+
+            <div class="tre-forms">
+                <article class="tre-card">
+                    <p class="tre-label">Form 7600A</p>
+                    <h3>The general terms</h3>
+                    <p>3 pages, 27 fields: the agencies, duration, estimated total and approvals.</p>
+                </article>
+                <article class="tre-card">
+                    <p class="tre-label">Form 7600B</p>
+                    <h3>The specific order</h3>
+                    <p>8 pages, 126 fields: the work, cost, funding accounts, delivery and signatures.</p>
+                </article>
+            </div>
+
+            <figure class="tre-figure" data-slot="Add: Lean UX Canvas">
+                <img src="../images/treasora/lean-ux-canvas.png" alt="Lean UX Canvas for the PFF Interagency Agreement Module" onerror="this.closest('figure').classList.add('empty')">
+                <figcaption>Our Lean UX Canvas: users, hypotheses and our riskiest assumption</figcaption>
+            </figure>
+
+            <div class="tre-compare">
+                <figure class="tre-figure" data-slot="Add: competitive analysis grid">
+                    <img src="../images/treasora/competitive-grid.png" alt="Positioning grid comparing Treasora with five similar tools by breadth of features and focus of users" onerror="this.closest('figure').classList.add('empty')">
+                    <figcaption>Where Treasora sits among similar tools (public sources)</figcaption>
                 </figure>
+                <ul class="tre-list">
+                    <li>General budgeting platforms lack agreement support. Disaster trackers lack modern AI. The space between is open.</li>
+                    <li>Trusted tools show human support, and AI-forward tools say little about data. Treasora can do both.</li>
+                    <li>Most follow familiar dashboard patterns, so we will match what users already know.</li>
+                </ul>
+            </div>
+        </section>
 
-                <ol class="steps">
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">1</span>
-                        <div class="step-body">
-                            <h3>Learn the domain and frame the problem <span class="tag done">Done</span></h3>
-                            <p>We started with the client: we met with PFF's CEO and design systems team, studied Forms 7600A and 7600B, G-Invoicing and InCEP, and compared existing tools. Then we pulled it together in a Lean UX Canvas.</p>
+        <!-- UNDERSTAND: INCEP SCREENS -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-incep">
+            <header class="tre-head">
+                <p class="tre-eyebrow">Understand · <span class="tre-st done">Done</span></p>
+                <h2 id="tre-incep">Understanding the existing workflow</h2>
+                <p>Before designing the IAA module, we examined how transactions, funding and approvals are managed in InCEP today.</p>
+            </header>
 
-                                <figure class="tre-figure" data-slot="Add: forms overview">
-                                    <img src="../images/treasora/forms-overview.png" alt="Thumbnails of Form 7600A, three pages, and Form 7600B, eight pages, shown blurred" onerror="this.closest('figure').classList.add('empty')">
-                                    <figcaption>Forms 7600A (top) and 7600B (bottom), blurred</figcaption>
-                                </figure>
-
-                                <div class="tre-forms">
-                                    <article class="tre-card">
-                                        <span class="tre-role-tag">Form 7600A</span>
-                                        <h4>The general terms</h4>
-                                        <p class="tre-small">3 pages, 27 numbered fields</p>
-                                        <ul class="tre-list">
-                                            <li>Who the two agencies are</li>
-                                            <li>How long the agreement lasts</li>
-                                            <li>Estimated total amount</li>
-                                            <li>Approvals from both sides</li>
-                                        </ul>
-                                    </article>
-                                    <article class="tre-card">
-                                        <span class="tre-role-tag">Form 7600B</span>
-                                        <h4>The specific order</h4>
-                                        <p class="tre-small">8 pages, 126 numbered fields</p>
-                                        <ul class="tre-list">
-                                            <li>The work, line items and cost</li>
-                                            <li>Funding accounts</li>
-                                            <li>Delivery and billing</li>
-                                            <li>Program and funding officials sign</li>
-                                        </ul>
-                                    </article>
-                                </div>
-
-                            <p class="tre-small">The canvas lists who we're designing for, what we believe will make the module succeed, and our riskiest assumption: what pain points users have in today's agreement and reimbursement process.</p>
-                            <figure class="tre-figure" data-slot="Add: Lean UX Canvas">
-                                <a href="../images/treasora/lean-ux-canvas.png" target="_blank" rel="noopener">
-                                    <img src="../images/treasora/lean-ux-canvas.png" alt="Lean UX Canvas for the PFF Interagency Agreement Module, with boxes for business problem, users, solutions, outcomes, hypotheses and what to learn first" onerror="this.closest('figure').classList.add('empty')">
-                                </a>
-                                <figcaption>Our Lean UX Canvas (first iteration, September 2026)</figcaption>
-                                <p class="tre-hint">Click to view full size</p>
-                            </figure>
-
-                            <p class="tre-small">We compared six tools on two questions: who they serve, from broad to niche, and what they cover, from broad to specialized.</p>
-
-                            <div class="tre-compare">
-                                <figure class="tre-figure" data-slot="Add: competitive analysis grid">
-                                    <img src="../images/treasora/competitive-grid.png" alt="Positioning grid comparing Treasora with Euna Solutions, OpenGov, G-Invoicing, Significance Inc. and Pebble Impact by breadth of features and focus of users" onerror="this.closest('figure').classList.add('empty')">
-                                    <figcaption>Where Treasora sits among similar tools</figcaption>
-                                </figure>
-                                <div class="tre-compare-list">
-                                    <article class="tre-card">
-                                        <h4>OpenGov</h4>
-                                        <p class="tre-small">“Public Service Platform exclusively for local and state government with powerful products for Finance, Permitting, Public Works, Procurement, and Budgeting.”</p>
-                                        <p class="tre-small">Serves about 2,000 agencies with a wide feature set, including disaster recovery tracking. <a class="tre-link" href="https://opengov.com" target="_blank" rel="noopener">opengov.com</a></p>
-                                    </article>
-                                    <article class="tre-card">
-                                        <h4>G-Invoicing</h4>
-                                        <p class="tre-small">“Solution to address accounting and reporting challenges around buy and sell transactions by providing a common platform for inter-governmental transaction.”</p>
-                                        <p class="tre-small">Built for federal agencies around one job: terms, orders and settlement. <a class="tre-link" href="https://www.gsa.gov/buy-through-us/shared-services/ginvoicing" target="_blank" rel="noopener">gsa.gov</a></p>
-                                    </article>
-                                </div>
-                            </div>
-
-                            <div class="tre-learn">
-                                <p class="tre-small"><strong>What we learned</strong></p>
-                                <ul class="tre-list">
-                                    <li>Tools fall into two camps: general budgeting platforms with no agreement or reimbursement support, and disaster cost trackers with no modern AI budgeting. The space between them is open.</li>
-                                    <li>Trusted tools say "we understand your world" and show human support. AI-forward tools win on polish but say little about data handling. Treasora can do both.</li>
-                                    <li>Most tools follow familiar dashboard patterns, so we will match what users already know to make onboarding easier.</li>
-                                </ul>
-                                <p class="tre-small">Most of these tools sit behind a demo request, so this comparison is built from public pages and documentation.</p>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">2</span>
-                        <div class="step-body">
-                            <h3>Talk to the people who do this work <span class="tag now">In progress</span></h3>
-                            <p>We are recruiting and interviewing agency staff about their daily work, the tools they use, what slows them down and how they feel about AI help. We cluster notes from each interview in FigJam to find patterns the whole team can agree on.</p>
-                            <p class="tre-small">Early themes are not final requirements until we have talked to more people.</p>
-                                <ul class="tre-chips">
-                                    <li>13 people invited</li>
-                                    <li>9 interviews scheduled</li>
-                                    <li>9 completed</li>
-                                </ul>
-                                <figure class="tre-figure" data-slot="Add: FigJam interview board, text blurred">
-                                    <img src="../images/treasora/affinity-map.png" alt="FigJam board with one row of sticky notes per interview participant, color-coded for quotes, insights and questions" onerror="this.closest('figure').classList.add('empty')">
-                                    <figcaption>Interpreting each interview together in FigJam (details blurred)</figcaption>
-                                </figure>
-                        </div>
-                    </li>
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">3</span>
-                        <div class="step-body">
-                            <h3>Map the module, then sketch it <span class="tag done">Done</span></h3>
-                            <p>We mapped the module from a dashboard that shows what needs attention and what is waiting for you, to creating a new agreement, to each agreement's orders, payments, amendments, documents, history and closeout. Color marks where we added quality checks (yellow), AI support (blue) and client suggestions (orange).</p>
-                            <figure class="tre-figure" data-slot="Add: information architecture">
-                                <a href="../images/treasora/information-architecture.png" target="_blank" rel="noopener">
-                                    <img src="../images/treasora/information-architecture.png" alt="Information architecture diagram: an IAA module dashboard branching into needs attention, awaiting your action, create new, and a table of agreements, each with its own steps" onerror="this.closest('figure').classList.add('empty')">
-                                </a>
-                                <figcaption>Information architecture of the IAA module</figcaption>
-                                <p class="tre-hint">Click to view full size</p>
-                            </figure>
-                            <p>Low-fidelity wireframes then explore two ideas: a dashboard that shows every agreement's money at a glance, and a form that helps fill in a new transaction.</p>
-                            <div class="tre-pair">
-                                <figure class="tre-figure" data-slot="Add: dashboard wireframe">
-                                    <img src="../images/treasora/wireframe-dashboard.png" alt="Low-fidelity wireframe of an interagency agreements dashboard with funding totals, a reimbursement chart, items needing attention and a table of agreements" onerror="this.closest('figure').classList.add('empty')">
-                                    <figcaption>Dashboard</figcaption>
-                                </figure>
-                                <figure class="tre-figure" data-slot="Add: form wireframe">
-                                    <img src="../images/treasora/wireframe-form.png" alt="Low-fidelity wireframe of a new transaction form with an agreement snapshot panel beside it" onerror="this.closest('figure').classList.add('empty')">
-                                    <figcaption>Form assistance</figcaption>
-                                </figure>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">4</span>
-                        <div class="step-body">
-                            <h3>Next: prototype and test <span class="tag next">Next</span></h3>
-                            <p>We will turn our findings into requirements and build clickable prototypes that are ready for developer handoff. The web version covers the full lifecycle, from uploading 7600A and 7600B forms to approvals and financial tracking. The mobile version focuses on checking status, pending approvals and money.</p>
-                            <p class="tre-small">We plan to test these tasks: finding and opening agreements, reviewing AI-extracted form data, approving requests, and tracking financial activity.</p>
-                        </div>
-                    </li>
-                </ol>
-            </section>
-
-            <!-- USER RESEARCH -->
-            <section class="tre-section reveal-right" aria-labelledby="tre-research">
-                <p class="tre-eyebrow">User research</p>
-                <h2 id="tre-research">What interviews showed us</h2>
-                <p>We interviewed nine people: the client's CEO, program budget analysts, financial analysts and a cybersecurity expert. Then we grouped their notes into patterns in FigJam.</p>
-
-                <figure class="tre-figure" data-slot="Add: FigJam themes or affinity groups (text blurred)">
-                    <img src="../images/treasora/affinity-groups.png" alt="FigJam board where interview notes are grouped into themes" onerror="this.closest('figure').classList.add('empty')">
-                    <figcaption>Interview notes grouped into themes (details blurred)</figcaption>
-                </figure>
-
-                <h3 class="tre-h3">Key findings</h3>
-                <div class="tre-themes">
-                    <article class="tre-card">
-                        <span class="tre-num">1</span>
-                        <h4>Triple data entry</h4>
-                        <p>The same details go into a PDF, InCEP and G-Invoicing.</p>
-                    </article>
-                    <article class="tre-card">
-                        <span class="tre-num">2</span>
-                        <h4>Late error catching</h4>
-                        <p>Mistakes surface only after G-Invoicing rejects a record.</p>
-                    </article>
-                    <article class="tre-card">
-                        <span class="tre-num">3</span>
-                        <h4>Weak guardrails</h4>
-                        <p>Everyone sees the same options, whatever their role.</p>
-                    </article>
-                    <article class="tre-card">
-                        <span class="tre-num">4</span>
-                        <h4>Workarounds</h4>
-                        <p>Paper signatures and Excel trackers fill the gaps.</p>
-                    </article>
-                    <article class="tre-card">
-                        <span class="tre-num">5</span>
-                        <h4>Unclear status</h4>
-                        <p>Users can't easily see where an agreement stands.</p>
-                    </article>
-                    <article class="tre-card">
-                        <span class="tre-num">6</span>
-                        <h4>AI needs trust</h4>
-                        <p>Useful, but raises security and reliability concerns.</p>
-                    </article>
-                </div>
-
-                <h3 class="tre-h3">Who we are designing for</h3>
-                <div class="tre-persona">
-                    <figure class="tre-figure" data-slot="Add: persona image">
-                        <img src="../images/treasora/persona.png" alt="Persona card for a program budget analyst, with goals, frustrations and daily tools" onerror="this.closest('figure').classList.add('empty')">
+            <div class="tre-screens">
+                <article class="tre-card tre-screen wide">
+                    <figure class="tre-figure" data-slot="Add: annotated Commitment Register screenshot (blur names)">
+                        <img src="../images/treasora/incep/commitment-register.png" alt="InCEP commitment register screen with annotations" onerror="this.closest('figure').classList.add('empty')">
                     </figure>
-                    <article class="tre-card">
-                        <span class="tre-role-tag">Persona</span>
-                        <h4>[Persona name], Program Budget Analyst</h4>
-                        <p class="tre-small"><strong>Needs:</strong> to set up an agreement once and know where it stands.</p>
-                        <p class="tre-small"><strong>Frustrated by:</strong> entering the same details in three systems and finding errors only after a rejection.</p>
-                        <p class="tre-small"><strong>Uses:</strong> Excel trackers, PDFs, InCEP, G-Invoicing.</p>
-                    </article>
-                </div>
+                    <h3><span>01</span> Transaction-centered records</h3>
+                    <p>Agreement information is organized around individual financial transactions.</p>
+                </article>
+                <article class="tre-card tre-screen">
+                    <figure class="tre-figure" data-slot="Add: Edit Funding screenshot (blur names)">
+                        <img src="../images/treasora/incep/edit-funding.png" alt="InCEP edit funding screen with annotations" onerror="this.closest('figure').classList.add('empty')">
+                    </figure>
+                    <h3><span>02</span> Multiple funding sources</h3>
+                    <p>One transaction, multiple contributing accounts.</p>
+                </article>
+                <article class="tre-card tre-screen">
+                    <figure class="tre-figure" data-slot="Add: Spend Plan screenshot (blur names)">
+                        <img src="../images/treasora/incep/spend-plan.png" alt="InCEP spend plan screen with annotations" onerror="this.closest('figure').classList.add('empty')">
+                    </figure>
+                    <h3><span>03</span> Budget visibility</h3>
+                    <p>Financial context lives in separate records.</p>
+                </article>
+            </div>
 
-                <h3 class="tre-h3">Design opportunities</h3>
-                <div class="tre-opps">
-                    <article class="tre-card">
-                        <h4>Enter details once</h4>
-                        <ul class="tre-list">
-                            <li>PDF beside the form</li>
-                            <li>Remove unneeded fields</li>
-                        </ul>
-                    </article>
-                    <article class="tre-card">
-                        <h4>Catch errors early</h4>
-                        <ul class="tre-list">
-                            <li>Review screen before sending</li>
-                            <li>Autocomplete for accounting numbers</li>
-                        </ul>
-                    </article>
-                    <article class="tre-card">
-                        <h4>Show where things stand</h4>
-                        <ul class="tre-list">
-                            <li>Status at a glance</li>
-                            <li>Funding history in context</li>
-                            <li>Tooltips instead of manuals</li>
-                        </ul>
-                    </article>
-                </div>
-            </section>
+            <p class="tre-callout"><strong>Our design opportunity:</strong> Simplify agreement management without losing the financial detail and controls users rely on.</p>
+        </section>
 
-            <p class="tre-confidential">
-                Client work in progress. Some details are simplified or left out to respect PFF's confidentiality.
-            </p>
+        <!-- SPRINT 2 -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-s2">
+            <header class="tre-head">
+                <p class="tre-eyebrow">Sprint 2 · <span class="tre-st done">Done</span></p>
+                <h2 id="tre-s2">Making sense of our research</h2>
+                <p>We interviewed the client's CEO, program budget analysts, financial analysts and a cybersecurity expert. In FigJam, we built themes from the bottom up.</p>
+            </header>
 
-        </main>
+            <ul class="tre-stats">
+                <li><strong>9</strong><span>Interviews</span></li>
+                <li><strong>4</strong><span>Levels of synthesis</span></li>
+                <li><strong>6</strong><span>Key findings</span></li>
+            </ul>
+
+            <figure class="tre-figure" data-slot="Add: FigJam synthesis board (text blurred)">
+                <img src="../images/treasora/affinity/affinity-finals.png" alt="FigJam board where interview notes are grouped into four levels of themes" onerror="this.closest('figure').classList.add('empty')">
+                <figcaption>Our FigJam synthesis board (details blurred)</figcaption>
+                <ul class="tre-legend">
+                    <li><i class="tre-dot yellow"></i>Observations</li>
+                    <li><i class="tre-dot blue"></i>Insights</li>
+                    <li><i class="tre-dot pink"></i>User needs</li>
+                    <li><i class="tre-dot green"></i>Themes</li>
+                </ul>
+            </figure>
+
+            <div class="tre-themes">
+                <article class="tre-card">
+                    <i class="fa-solid fa-copy"></i>
+                    <h3>Unnecessary manual work</h3>
+                    <p>The same details go into PDFs, InCEP and G-Invoicing.</p>
+                    <p class="tre-dir"><strong>Direction:</strong> scan documents, auto-fill fields, reuse past agreements.</p>
+                </article>
+                <article class="tre-card">
+                    <i class="fa-solid fa-table"></i>
+                    <h3>Reliance on outside tools</h3>
+                    <p>Spreadsheets and paper fill the gaps.</p>
+                    <p class="tre-dir"><strong>Direction:</strong> one place for records, documents and tasks.</p>
+                </article>
+                <article class="tre-card">
+                    <i class="fa-solid fa-eye"></i>
+                    <h3>Limited workflow visibility</h3>
+                    <p>It's hard to see where an agreement stands or who acts next.</p>
+                    <p class="tre-dir"><strong>Direction:</strong> status tracking, reminders for approvals and overdue invoices, clear approval owners.</p>
+                </article>
+                <article class="tre-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Different user needs</h3>
+                    <p>Experts and newer users need different detail.</p>
+                    <p class="tre-dir"><strong>Direction:</strong> role-based views, in-context guidance, configurable approval steps.</p>
+                </article>
+                <article class="tre-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>Responsible AI integration</h3>
+                    <p>AI can save time, but security and accuracy concerns remain.</p>
+                    <p class="tre-dir"><strong>Direction:</strong> human review and transparent suggestions.</p>
+                </article>
+            </div>
+
+            <p class="tre-callout"><strong>Design principle:</strong> Keep financial accuracy, security, accessibility and government controls intact. These are proposed directions, not yet tested.</p>
+        </section>
+
+        <!-- NEXT: IDEATE -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-s3">
+            <header class="tre-head">
+                <p class="tre-eyebrow">Ideate · <span class="tre-st now">In progress</span></p>
+                <h2 id="tre-s3">From research to information architecture</h2>
+                <p>Documentation errors often went unnoticed until G-Invoicing rejected an agreement. So we mapped the module, from agreement creation to approvals, orders, payments, amendments and closeout, and built in validation checkpoints, side-by-side document comparison and customizable guidance. We reviewed it with the client, who stressed flexible approval workflows, intuitive navigation and keeping a history of past agreements.</p>
+            </header>
+
+            <figure class="tre-figure" data-slot="Add: information architecture">
+                <img src="../images/treasora/information-architecture.png" alt="Information architecture diagram of the IAA module" onerror="this.closest('figure').classList.add('empty')">
+                <figcaption>First draft of the information architecture. Color marks quality checks (yellow), AI support (blue) and client suggestions (orange).</figcaption>
+            </figure>
+
+            <p class="tre-callout"><strong>Next:</strong> low-fidelity wireframes for a dashboard that shows every agreement's money at a glance, and a form that helps fill in a new transaction.</p>
+        </section>
+
+        <!-- LATER: PROTOTYPE -->
+        <section class="tre-section reveal-right" aria-labelledby="tre-s4">
+            <header class="tre-head">
+                <p class="tre-eyebrow">Prototype · <span class="tre-st later">Later</span></p>
+                <h2 id="tre-s4">Prototype and test</h2>
+                <p>We will turn our findings into clickable web and mobile prototypes ready for developer handoff, then test finding agreements, reviewing AI-extracted data, approving requests and tracking money.</p>
+            </header>
+        </section>
+
+        <p class="tre-confidential">Client work in progress. Some details are simplified or left out to respect PFF's confidentiality.</p>
+
+    </main>
+    
     </div>
     <script src="../main.js"></script>
 </body>

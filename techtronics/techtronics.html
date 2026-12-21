@@ -9,23 +9,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
-</head>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Techtronics Case Study</title>
-    <link rel="stylesheet" href="../landing.css">
-    <link rel="stylesheet" href="techtronics.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -36,18 +19,16 @@
 
     <div class="container">
         <aside class="sidebar" id="sidebar-container"></aside>
+
         <main class="content">
 
-            <!-- ============================================================
-                 HERO (unchanged)
-                 ============================================================ -->
             <section class="project-hero">
                 <div class="hero-left">
                     <div class="hero-badge-wrapper">
                         <span class="badge teal">UX CASE STUDY</span>
                     </div>
                     <h1 class="project-title">Techtronics: <br><span class="accent-text">Electronics &amp; E-commerce UX</span></h1>
-                    <p class="hero-description-text">By automating user interviews and auditing existing e-commerce experiences - Amazon and BestBuy, we aim to design an interface that helps users shop electronic products more confidently and efficiently.</p>
+                    <p class="hero-description-text">By interviewing shoppers and auditing Amazon and Best Buy, we designed an interface that helps people buy electronics with confidence.</p>
 
                     <div class="meta-group">
                         <div class="meta-item">
@@ -89,12 +70,6 @@
             </section>
 
 
-            <!-- ============================================================
-                 CASE STUDY BODY
-                 Pattern for every step:  <div class="sprint-row"> text + visual </div>
-                   .flip  = visual on the LEFT, text on the right
-                   .stack = text on top, visual full width underneath
-                 ============================================================ -->
             <div class="case-body">
 
                 <!-- ======================= 01 OVERVIEW ======================= -->
@@ -103,7 +78,7 @@
                         <span class="sprint-num">01</span>
                         <div>
                             <h2 id="h-overview">Overview</h2>
-                            <p class="sprint-intro">A guided shopping assistant for people who find buying electronics overwhelming.</p>
+                            <p class="sprint-intro">A guided shopping assistant for people overwhelmed by electronics.</p>
                         </div>
                     </header>
 
@@ -111,33 +86,26 @@
                         <div class="overview-card card-peach">
                             <div class="overview-card-icon"><i class="fa-regular fa-face-tired"></i></div>
                             <h3>Problem</h3>
-                            <p>75% of interviewed shoppers postpone or abandon purchases because of information overload and decision fatigue.</p>
+                            <p>75% of interviewed shoppers postpone or abandon purchases from information overload.</p>
                         </div>
                         <div class="overview-card card-blue">
                             <div class="overview-card-icon"><i class="fa-solid fa-bullseye"></i></div>
                             <h3>Goal</h3>
-                            <p>Streamlined browsing and confident checkout, without comparing products across countless tabs.</p>
+                            <p>Confident checkout, without comparing products across countless tabs.</p>
                         </div>
                         <div class="overview-card card-green">
                             <div class="overview-card-icon"><i class="fa-solid fa-robot"></i></div>
                             <h3>Solution</h3>
-                            <p>Gizmo, a guided shopping assistant that asks a few questions, recommends 3–5 products, and walks users through checkout.</p>
+                            <p>Gizmo asks a few questions, recommends 3–5 products and guides checkout.</p>
                         </div>
                     </div>
 
                     <div class="core-takeaway reveal-right">
                         <span class="ct-tag"><i class="fa-solid fa-star"></i> The Problem</span>
-
                         <p class="ct-quote">
-                            Shoppers need a <em>reliable</em>, <em>efficient</em>, <em>personalized</em> way to find products that fit their needs
+                            Shoppers need a <em>reliable</em>, <em>efficient</em>, <em>personalized</em> way to find products
                             <span class="ct-without">without being <br><mark>cognitively overwhelmed</mark>.</span>
                         </p>
-
-                        <ul class="ct-pills">
-                            <li><i class="fa-solid fa-shield-halved"></i> Reliable</li>
-                            <li><i class="fa-solid fa-bolt"></i> Efficient</li>
-                            <li><i class="fa-solid fa-wand-magic-sparkles"></i> Personalized</li>
-                        </ul>
                     </div>
                 </section>
 
@@ -148,31 +116,24 @@
                         <span class="sprint-num">02</span>
                         <div>
                             <h2 id="h-research">Research</h2>
-                            <p class="sprint-intro">Three interviews and two competitor audits to see how people shop for tech and where today's platforms fall short.</p>
+                            <p class="sprint-intro">Three interviews and two competitor audits.</p>
                         </div>
                     </header>
 
-                    <!-- 2a. Interviews + affinity map  (text LEFT, visual RIGHT) -->
                     <div class="sprint-row reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Interviews &amp; synthesis</span>
+                            <span class="step">Interviews</span>
                             <h3>What we heard</h3>
-                            <p>Our team interviewed three shoppers and captured 12 observations. I grouped them on an affinity map, and four themes kept coming back, from decision overload to wanting more than a plain store.</p>
+                            <p>We interviewed three shoppers and captured 12 observations. I clustered them on an affinity map into four themes.</p>
                             <p class="takeaway"><strong>Takeaway:</strong> shoppers don't lack options, they lack a way to narrow them down.</p>
                         </div>
                         <div class="sprint-visual">
                             <figure class="visual">
-                                <a class="visual-frame light" href="../images/techtronics/ideation/affinity-map-clustered.png" target="_blank" rel="noopener">
+                                <div class="visual-frame light">
                                     <img src="../images/techtronics/ideation/affinity-map-clustered.png" alt="Affinity map clustered into four themes">
-                                </a>
-                                <figcaption>Affinity map, clustered into four themes (click to enlarge)</figcaption>
+                                </div>
+                                <figcaption>Affinity map</figcaption>
                             </figure>
-                            <details class="evidence">
-                                <summary><i class="fa-solid fa-diagram-project"></i> See the raw interview notes</summary>
-                                <a class="visual-frame light" href="../images/techtronics/ideation/affinity-map.png" target="_blank" rel="noopener">
-                                    <img src="../images/techtronics/ideation/affinity-map.png" alt="Affinity map: 12 raw sticky notes from three interviewers">
-                                </a>
-                            </details>
                         </div>
                     </div>
 
@@ -180,207 +141,100 @@
                         <div class="sticky-note red">
                             <div class="icon-wrapper"><img src="../images/doodle-icons/emojis/sad-emoji.svg" alt="" class="doodle-icon"></div>
                             <h4 class="note-title">Too Many Choices</h4>
-                            <p class="note-content">Too much information makes shoppers stressed.</p>
-                            <span class="note-author">Theme A</span>
+                            <p class="note-content">Information overload stresses shoppers.</p>
                         </div>
                         <div class="sticky-note red">
                             <div class="icon-wrapper"><img src="../images/doodle-icons/hand gestures/thumbs-up.svg" alt="" class="doodle-icon"></div>
                             <h4 class="note-title">Trust Matters</h4>
-                            <p class="note-content">People want good reviews before they buy.</p>
-                            <span class="note-author">Theme B</span>
+                            <p class="note-content">Good reviews come first.</p>
                         </div>
                         <div class="sticky-note red">
                             <div class="icon-wrapper"><img src="../images/doodle-icons/interface/zap.svg" alt="" class="doodle-icon"></div>
                             <h4 class="note-title">Quick &amp; Easy</h4>
-                            <p class="note-content">Busy shoppers want everything in one place.</p>
-                            <span class="note-author">Theme C</span>
+                            <p class="note-content">Everything in one place.</p>
                         </div>
                         <div class="sticky-note red">
                             <div class="icon-wrapper"><img src="../images/doodle-icons/e-commerce/bag-2.svg" alt="" class="doodle-icon"></div>
                             <h4 class="note-title">More Than a Store</h4>
-                            <p class="note-content">Shoppers like extra services, not just products.</p>
-                            <span class="note-author">Theme D</span>
+                            <p class="note-content">Extra services, not just products.</p>
                         </div>
                     </div>
 
-                    <!-- 2b. Personas  (visual LEFT, text RIGHT) -->
                     <div class="sprint-row flip reveal-right">
                         <div class="sprint-text">
                             <span class="step">Personas</span>
                             <h3>Who we designed for</h3>
-                            <p>The interviews gave me two personas. Harry wants something good that fits his budget without the hassle. Zoey overthinks and researches heavily before buying expensive tech. They set the priorities for everything that followed.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> Harry and Zoey showed us which competitor features to keep and improve: a virtual assistant, product filters, reviews and detailed specs, made simpler and easier to trust.</p>
+                            <p>Two personas set our priorities.</p>
                         </div>
                         <div class="sprint-visual persona-stack">
                             <div class="persona-mini">
                                 <img src="../images/techtronics/ideation/harrypham.png" alt="Harry Pham">
                                 <div>
                                     <strong>Harry Pham</strong>
-                                    <span>Freelance Artist, 26 · Austin, TX</span>
-                                    <p class="persona-line">“I just want something good that fits my budget without the hassle.”</p>
-                                    <p><b>Needs:</b> trusted expert recommendations, frictionless search.</p>
-                                    <p><b>Struggles with:</b> too many options, tech jargon, hard-to-use comparison tools.</p>
+                                    <span>Freelance Artist, 26</span>
+                                    <p>Wants something good within budget, without the hassle.</p>
                                 </div>
                             </div>
                             <div class="persona-mini">
                                 <img src="../images/techtronics/ideation/zoeylin.png" alt="Zoey Lin">
                                 <div>
                                     <strong>Zoey Lin</strong>
-                                    <span>Postgrad Student, 30 · Greenbelt, MD</span>
-                                    <p class="persona-line">“I tend to overthink. I need to do a lot of research for expensive tech.”</p>
-                                    <p><b>Needs:</b> group consensus and reviews, transparent specs.</p>
-                                    <p><b>Struggles with:</b> information overload, difficulty interpreting technical details.</p>
+                                    <span>Postgrad Student, 30</span>
+                                    <p>Overthinks and researches heavily before buying expensive tech.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 2c. Competitors  (text on top, cards full width) -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
                             <span class="step">Competitor audit</span>
                             <h3>What competitors do</h3>
-                            <p>I audited Amazon and Best Buy on onboarding, navigation, discovery, checkout, personalization and unique value. Amazon wins on variety and checkout but feels cluttered. Best Buy is more focused on tech but narrower and slower.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> neither one helps a hesitant shopper decide.</p>
+                            <p>I audited Amazon and Best Buy on six criteria, from onboarding to checkout.</p>
                         </div>
-
-                        <details class="evidence">
-                            <summary><i class="fa-solid fa-clipboard-check"></i> See the 6 criteria I audited against</summary>
-                            <a class="visual-frame light" href="../images/techtronics/ideation/competitive-map-clustered.png" target="_blank" rel="noopener">
-                                <img src="../images/techtronics/ideation/competitive-map-clustered.png" alt="Competitive analysis evaluation criteria: onboarding, navigation and information architecture, product browsing, checkout process, user accounts, and special value propositions">
-                            </a>
-                        </details>                        
 
                         <div class="sprint-visual">
                             <div class="compare" role="table" aria-label="Amazon versus Best Buy">
-
-                                <!-- header row -->
                                 <div class="compare-row compare-head" role="row">
                                     <div class="compare-label" role="columnheader"></div>
                                     <div class="compare-col" role="columnheader">
                                         <span class="compare-logo comp-icon-amazon"><img src="../images/techtronics/ideation/amazon-logo.png" alt=""></span>
                                         <strong>Amazon</strong>
-                                        <small>Global generalist marketplace</small>
                                     </div>
                                     <div class="compare-vs" aria-hidden="true">VS</div>
                                     <div class="compare-col" role="columnheader">
                                         <span class="compare-logo comp-icon-bestbuy"><img src="../images/techtronics/ideation/bestbuy-logo.png" alt=""></span>
                                         <strong>Best Buy</strong>
-                                        <small>U.S. electronics specialist</small>
                                     </div>
                                 </div>
 
-                                <!-- key features -->
-                                <div class="compare-row" role="row">
-                                    <div class="compare-label" role="rowheader"><i class="fa-solid fa-list-check"></i> Key features</div>
-                                    <div class="compare-cell" role="cell" data-store="Amazon">
-                                        <ul class="chips">
-                                            <li>Virtual assistant</li><li>Shipping options</li><li>Product filters</li>
-                                            <li>Extensive reviews</li><li>Prime benefits</li>
-                                        </ul>
-                                    </div>
-                                    <div class="compare-vs" aria-hidden="true"></div>
-                                    <div class="compare-cell" role="cell" data-store="Best Buy">
-                                        <ul class="chips">
-                                            <li>Virtual assistant</li><li>In-store pickup</li><li>Large search categories</li>
-                                            <li>Live chat &amp; experts</li><li>Detailed product pages</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- strengths -->
                                 <div class="compare-row" role="row">
                                     <div class="compare-label good" role="rowheader"><i class="fa-solid fa-circle-check"></i> Strengths</div>
                                     <div class="compare-cell" role="cell" data-store="Amazon">
-                                        <ul class="ticks good"><li>Unmatched variety</li><li>Frictionless checkout</li><li>Efficient logistics</li></ul>
+                                        <ul class="ticks good"><li>Unmatched variety</li><li>Frictionless checkout</li></ul>
                                     </div>
                                     <div class="compare-vs" aria-hidden="true"></div>
                                     <div class="compare-cell" role="cell" data-store="Best Buy">
-                                        <ul class="ticks good"><li>Quick tech discovery</li><li>Easy returns management</li><li>Omnichannel ease</li></ul>
+                                        <ul class="ticks good"><li>Quick tech discovery</li><li>Easy returns</li></ul>
                                     </div>
                                 </div>
 
-                                <!-- weaknesses -->
                                 <div class="compare-row" role="row">
                                     <div class="compare-label bad" role="rowheader"><i class="fa-solid fa-circle-xmark"></i> Weaknesses</div>
                                     <div class="compare-cell" role="cell" data-store="Amazon">
-                                        <ul class="ticks bad"><li>Counterfeit risks</li><li>UI visual clutter</li><li>Fragmented search</li></ul>
+                                        <ul class="ticks bad"><li>Cluttered interface</li><li>Fragmented search</li></ul>
                                     </div>
                                     <div class="compare-vs" aria-hidden="true"></div>
                                     <div class="compare-cell" role="cell" data-store="Best Buy">
-                                        <ul class="ticks bad"><li>Narrow inventory</li><li>Slower app speed</li><li>Higher price floor</li></ul>
+                                        <ul class="ticks bad"><li>Narrow inventory</li><li>Slower app</li></ul>
                                     </div>
                                 </div>
 
-                                <!-- the gap that Gizmo fills -->
                                 <div class="compare-gap">
                                     <i class="fa-solid fa-robot"></i>
-                                    <p><strong>The gap Gizmo fills:</strong> Gizmo guides a hesitant shopper to a confident choice through step-by-step questions and personalized product recommendations.</p>
+                                    <p><strong>The gap Gizmo fills:</strong> neither helps a hesitant shopper decide.</p>
                                 </div>
-                            </div>                            
-
-                            <details class="evidence">
-                                <summary><i class="fa-solid fa-images"></i> See the feature screenshots I audited</summary>
-                                <div class="shot-group">
-                                    <h4>Amazon</h4>
-                                    <div class="shot-strip">
-                                        <figure><img src="../images/techtronics/comp-features/amazon-assistant.jpg" alt="Amazon virtual assistant"><figcaption>Virtual Assistant</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/amazon-shipping.jpg" alt="Amazon shipping options"><figcaption>Fast Shipping Options</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/amazon-filter.jpg" alt="Amazon smart filters"><figcaption>Smart Filters</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/amazon-reviews.jpg" alt="Amazon customer reviews"><figcaption>Customer Reviews</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/amazon-benefits.jpg" alt="Amazon Prime benefits"><figcaption>Prime Benefits</figcaption></figure>
-                                    </div>
-                                </div>
-                                <div class="shot-group">
-                                    <h4>Best Buy</h4>
-                                    <div class="shot-strip">
-                                        <figure><img src="../images/techtronics/comp-features/bestbuy-assistant.jpg" alt="Best Buy virtual assistant"><figcaption>Virtual Assistant</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/bestbuy-pickup.jpg" alt="Best Buy in-store pickup"><figcaption>In-store Pickup</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/bestbuy-catgories.jpg" alt="Best Buy search categories"><figcaption>Search Categories</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/bestbuy-support.jpg" alt="Best Buy customer support"><figcaption>Customer Support</figcaption></figure>
-                                        <figure><img src="../images/techtronics/comp-features/bestbuy-specs.jpg" alt="Best Buy product specs"><figcaption>Product Specs</figcaption></figure>
-                                    </div>
-                                </div>
-                            </details>
-                        </div>
-                    </div>
-
-                    <!-- 2d. Opportunities  (text on top, sticky notes full width) -->
-                    <div class="sprint-row stack reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Synthesis</span>
-                            <h3>Opportunities</h3>
-                            <p>The interview themes and the competitor gaps pointed to four ideas that would make our app stand out. Together they became the backbone of Gizmo.</p>
-                        </div>
-                        <div class="sprint-visual">
-
-                            <div class="sticky-grid">
-                                <div class="sticky-note blue">
-                                <div class="icon-wrapper"><img src="../images/doodle-icons/interface/switch.svg" alt="" class="doodle-icon"></div>
-                                    <h4 class="note-title">Compare Side by Side</h4>
-                                    <p class="note-content">Pick items and see them next to each other.</p>
-                                    <span class="note-author">Opportunity I</span>
-                                </div>
-                                <div class="sticky-note blue">
-                                    <div class="icon-wrapper"><img src="../images/doodle-icons/interface/search.svg" alt="" class="doodle-icon"></div>
-                                    <h4 class="note-title">Smarter Search</h4>
-                                    <p class="note-content">Choose how many results to see.</p>
-                                    <span class="note-author">Opportunity II</span>
-                                </div>
-                                <div class="sticky-note blue">
-                                    <div class="icon-wrapper"><img src="../images/doodle-icons/interface/menu.svg" alt="" class="doodle-icon"></div>
-                                    <h4 class="note-title">Simpler Menus</h4>
-                                    <p class="note-content">Fewer categories, easier to find things.</p>
-                                    <span class="note-author">Opportunity III</span>
-                                </div>
-                                <div class="sticky-note blue">
-                                    <div class="icon-wrapper"><img src="../images/doodle-icons/misc/bot.svg" alt="" class="doodle-icon"></div>
-                                    <h4 class="note-title">Gizmo, Your Guide</h4>
-                                    <p class="note-content">Answer a few questions, get 3–5 picks, check out.</p>
-                                    <span class="note-author">Opportunity IV</span>
-                                </div>
-                            </div> 
-                            
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -392,34 +246,30 @@
                         <span class="sprint-num">03</span>
                         <div>
                             <h2 id="h-design">Design Process</h2>
-                            <p class="sprint-intro">From user flow and structure to sketches and a first high-fidelity prototype.</p>
+                            <p class="sprint-intro">From structure and sketches to a first prototype.</p>
                         </div>
                     </header>
 
-                    <!-- 3a. User flow  (text LEFT, visual RIGHT) -->
                     <div class="sprint-row reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 1 · Structure</span>
+                            <span class="step">Structure</span>
                             <h3>User flow</h3>
-                            <p>A flat hierarchy connects the main hubs, so core features are never more than a couple of taps away. [Add one or two sentences on how you decided where Gizmo sits in the flow.]</p>
+                            <p>A flat hierarchy keeps core features within a couple of taps.</p>
                         </div>
                         <div class="sprint-visual">
                             <figure class="visual">
-                                <a class="visual-frame light" href="../images/techtronics/ideation/techtronics-userflow.png" target="_blank" rel="noopener">
+                                <div class="visual-frame light">
                                     <img src="../images/techtronics/ideation/techtronics-userflow.png" alt="Techtronics user flow diagram">
-                                </a>
-                                <figcaption>User flow (click to enlarge)</figcaption>
+                                </div>
                             </figure>
                         </div>
                     </div>
 
-                    <!-- 3b. Information architecture with toggle  (visual LEFT, text RIGHT) -->
                     <div class="sprint-row flip reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 1 · Structure</span>
+                            <span class="step">Structure</span>
                             <h3>Information architecture</h3>
-                            <p>Opportunity III called for fewer categories and menus built around core features. I mapped a separate structure for desktop and mobile so each fits how people actually use it. Toggle between them.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> While the desktop experience supports flexibility and multiple navigation options, the mobile experience prioritizes streamlined and logical shopping journey.</p>
+                            <p>I mapped separate desktop and mobile structures, with fewer categories built around core features.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="ia-toggle" role="group" aria-label="Choose information architecture view">
@@ -441,112 +291,107 @@
                         </div>
                     </div>
 
-                    <!-- 3c. Wireframes  (text LEFT, pair RIGHT) -->
                     <div class="sprint-row reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 2 · Sketching</span>
+                            <span class="step">Sketching</span>
                             <h3>Wireframes</h3>
-                            <p>I first sketched a comparison tray, where shoppers add several products and ask the AI to compare them. <strong>Midway through, we found Amazon had already released something similar, so we dropped it.</strong> We put that effort into Gizmo's shopping wizard instead, where the assistant offers options that help people figure out what they need before they pick a product. You can still see the tray in the Category sketch.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> when a competitor shipped our idea, we moved to the problem they don't solve: guiding shoppers who don't yet know what they need.</p>
+                            <p>I first sketched a product comparison tray. Midway through, Amazon released something similar, so we dropped it and focused on Gizmo's guided shopping.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="visual-pair">
                                 <figure class="visual">
-                                    <a class="visual-frame" href="../images/techtronics/ideation/desktop-wireframe.png" target="_blank" rel="noopener">
+                                    <div class="visual-frame">
                                         <img src="../images/techtronics/ideation/desktop-wireframe.png" alt="Desktop wireframe sketches">
-                                    </a>
+                                    </div>
                                     <figcaption>Desktop</figcaption>
                                 </figure>
                                 <figure class="visual">
-                                    <a class="visual-frame" href="../images/techtronics/ideation/mobile-wireframe.png" target="_blank" rel="noopener">
+                                    <div class="visual-frame">
                                         <img src="../images/techtronics/ideation/mobile-wireframe.png" alt="Mobile wireframe sketches">
-                                    </a>
+                                    </div>
                                     <figcaption>Mobile</figcaption>
                                 </figure>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 3c-2. Design system: colors -->
                     <div class="sprint-row reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 3 · Design system</span>
+                            <span class="step">Design system</span>
                             <h3>A calm palette with rules</h3>
-                            <p>We started from a base palette generated with Coolors, then picked a primary, an accent and dark neutrals for the interface. Greens and teals carry the brand and the Gizmo assistant, and the dark browns handle text and depth.</p>
-                            <p class="takeaway"><strong>Takeaway:</strong> teal buttons need dark text, not white, because white on teal falls below the 4.5:1 contrast minimum.</p>
+                            <p>Greens and teals carry the brand and Gizmo. Teal buttons use dark text, since white falls below the 4.5:1 contrast minimum.</p>
                         </div>
                         <div class="sprint-visual">
                             <ul class="palette">
-                                <li style="--c:#71F79F"><span class="swatch-chip"></span><strong>#71F79F</strong><em>Highlight</em><small>Dark text 12.6:1</small></li>
-                                <li style="--c:#3DD6DD"><span class="swatch-chip"></span><strong>#3DD6DD</strong><em>Accent</em><small>Dark text 9.6:1</small></li>
-                                <li style="--c:#15B097"><span class="swatch-chip"></span><strong>#15B097</strong><em>Primary</em><small>Dark text 6.2:1</small></li>
-                                <li style="--c:#513C2C"><span class="swatch-chip"></span><strong>#513C2C</strong><em>Secondary</em><small>White text 10.3:1</small></li>
-                                <li style="--c:#28190E"><span class="swatch-chip"></span><strong>#28190E</strong><em>Text &amp; depth</em><small>White text 17.0:1</small></li>
+                                <li style="--c:#71F79F"><span class="swatch-chip"></span><strong>#71F79F</strong></li>
+                                <li style="--c:#3DD6DD"><span class="swatch-chip"></span><strong>#3DD6DD</strong></li>
+                                <li style="--c:#15B097"><span class="swatch-chip"></span><strong>#15B097</strong></li>
+                                <li style="--c:#513C2C"><span class="swatch-chip"></span><strong>#513C2C</strong></li>
+                                <li style="--c:#28190E"><span class="swatch-chip"></span><strong>#28190E</strong></li>
                             </ul>
                         </div>
                     </div>
 
-                    <!-- 3c-3. Design system: components -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 3 · Design system</span>
+                            <span class="step">Design system</span>
                             <h3>A mobile component library</h3>
-                            <p>I built reusable components in Figma for navigation, search, product cards, Gizmo's pop-ups, checkout summaries and brand filters. Every component follows three rules, so the screens stay accessible and consistent.</p>
-                            <ul class="rule-chips">
-                                <li><strong>44px</strong> minimum touch target</li>
-                                <li><strong>16px</strong> minimum font size</li>
-                                <li><strong>375px</strong> width, fits every phone screen</li>
-                            </ul>
-                            <p>[Add the typeface you used and one sentence on why.]</p>
+                            <p>Reusable Figma components follow three rules: 44px touch targets, 16px minimum text, and a 375px width.</p>
                         </div>
                         <div class="sprint-visual">
                             <figure class="visual">
-                                <a class="visual-frame light" href="../images/techtronics/ideation/design-system.png" target="_blank" rel="noopener">
-                                    <img src="../images/techtronics/ideation/design-system.png" alt="Techtronics mobile component library in Figma: navigation bar, buttons, search, product cards, Gizmo info cards, checkout and brand components">
-                                </a>
-                                <figcaption>Mobile component library in Figma (click to enlarge)</figcaption>
+                                <div class="visual-frame light">
+                                    <img src="../images/techtronics/ideation/design-system.png" alt="Techtronics mobile component library in Figma">
+                                </div>
                             </figure>
                         </div>
                     </div>
 
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 3 · First prototype</span>
+                            <span class="step">First prototype</span>
                             <h3>First high-fidelity pass</h3>
-                                <p>I used Visily to turn my hand-drawn wireframes into the first high-fidelity prototype, then refined it in Figma using the design system. It covers three screens: the dashboard, Gizmo's guided shopping, and the product catalogue. This is the version we put in front of users.</p>
-                                <p class="tool-note"><i class="fa-solid fa-circle-info"></i> Visily has since been taken down, so the original generated files are no longer available.</p>
-                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a screen to see the full page.</p>
+                            <p>Visily turned my hand-drawn wireframes into screens, which I refined in Figma. Visily has since been taken down.</p>
                         </div>
                         <div class="sprint-visual">
-                            <div class="laptop-grid three">
-                                <div class="laptop-frame-card">
-                                    <div class="laptop-mockup-wrapper">
-                                        <div class="laptop-screen-viewport">
-                                            <img src="../images/techtronics/desktop-first-prototype/home-screen.png" alt="First prototype: desktop home screen" class="laptop-long-screen-img">
-                                        </div>
-                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
+                        <div class="laptop-grid">
+                            <div class="laptop-frame-card">
+                                <div class="laptop-mockup-wrapper">
+                                    <div class="laptop-screen-viewport">
+                                        <img src="../images/techtronics/desktop-first-prototype/home-screen.png" alt="First prototype: desktop dashboard" class="laptop-long-screen-img">
                                     </div>
-                                    <div class="frame-meta"><h3>Main Dashboard</h3></div>
+                                    <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                 </div>
-                                <div class="laptop-frame-card">
-                                    <div class="laptop-mockup-wrapper">
-                                        <div class="laptop-screen-viewport">
-                                            <img src="../images/techtronics/desktop-first-prototype/gizmo-screen.png" alt="First prototype: desktop Gizmo guided shopping" class="laptop-long-screen-img">
-                                        </div>
-                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Guided Shopping</h3></div>
-                                </div>
-                                <div class="laptop-frame-card">
-                                    <div class="laptop-mockup-wrapper">
-                                        <div class="laptop-screen-viewport">
-                                            <img src="../images/techtronics/desktop-first-prototype/product-catalogue.png" alt="First prototype: desktop product catalogue" class="laptop-long-screen-img">
-                                        </div>
-                                        <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
-                                    </div>
-                                    <div class="frame-meta"><h3>Product Catalogue</h3></div>
-                                </div>
+                                <div class="frame-meta"><h3>Dashboard</h3></div>
                             </div>
+                            <div class="laptop-frame-card">
+                                <div class="laptop-mockup-wrapper">
+                                    <div class="laptop-screen-viewport">
+                                        <img src="../images/techtronics/desktop-first-prototype/gizmo-screen.png" alt="First prototype: desktop guided shopping" class="laptop-long-screen-img">
+                                    </div>
+                                    <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
+                                </div>
+                                <div class="frame-meta"><h3>Guided shopping</h3></div>
+                            </div>
+                            <div class="laptop-frame-card">
+                                <div class="laptop-mockup-wrapper">
+                                    <div class="laptop-screen-viewport">
+                                        <img src="../images/techtronics/desktop-first-prototype/recommendations.png" alt="First prototype: desktop recommendations" class="laptop-long-screen-img">
+                                    </div>
+                                    <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
+                                </div>
+                                <div class="frame-meta"><h3>Recommendations</h3></div>
+                            </div>
+                            <div class="laptop-frame-card">
+                                <div class="laptop-mockup-wrapper">
+                                    <div class="laptop-screen-viewport">
+                                        <img src="../images/techtronics/desktop-first-prototype/express-checkout.png" alt="First prototype: desktop express checkout" class="laptop-long-screen-img">
+                                    </div>
+                                    <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
+                                </div>
+                                <div class="frame-meta"><h3>Express checkout</h3></div>
+                            </div>
+                        </div>
                         </div>
                     </div>
                 </section>
@@ -557,114 +402,51 @@
                     <header class="sprint-head reveal-right">
                         <span class="sprint-num">04</span>
                         <div>
-                            <h2 id="h-testing">Usability Testing &amp; Iteration</h2>
-                            <p class="sprint-intro">Three interviews on the first prototype showed what confused people, and what to change.</p>
+                            <h2 id="h-testing">Testing &amp; Iteration</h2>
+                            <p class="sprint-intro">Three interviews showed what confused people.</p>
                         </div>
                     </header>
 
-                    <!-- 4a. Method + participants  (text LEFT, visual RIGHT) -->
-                    <div class="sprint-row reveal-right">
-                        <div class="sprint-text">
-                            <span class="step">Sprint 4 · Testing</span>
-                            <h3>How we tested</h3>
-                            <p>The goal was to see how usable the high-fidelity prototype really was. We interviewed three people who matched our personas and varied in tech confidence and shopping habits.</p>
-                            <ul class="stat-chips">
-                                <li><strong>3</strong> participants</li>
-                                <li><strong>2</strong> platforms</li>
-                                <li><strong>4</strong> changes made</li>
-                            </ul>
-                        </div>
-                        <div class="sprint-visual tester-list">
-                            <div class="tester">
-                                <img src="../images/techtronics/ideation/participant-1.png" alt="Participant 1">
-                                <div>
-                                    <strong>Participant 1</strong>
-                                    <span>40 · Retired</span>
-                                    <p>Needs help shopping for tech.</p>
-                                </div>
-                            </div>
-                            <div class="tester">
-                                <img src="../images/techtronics/ideation/participant-2.png" alt="Participant 2">
-                                <div>
-                                    <strong>Participant 2</strong>
-                                    <span>26 · Product Designer</span>
-                                    <p>Tech-savvy, researches before buying.</p>
-                                </div>
-                            </div>
-                            <div class="tester">
-                                <img src="../images/techtronics/ideation/participant-3.png" alt="Participant 3">
-                                <div>
-                                    <strong>Participant 3</strong>
-                                    <span>21 · Student</span>
-                                    <p>Shops rarely, relies on reviews.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 4b. What we changed  (text on top, 4 notes full width) -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 5 · Iteration</span>
+                            <span class="step">Testing</span>
                             <h3>What we found, and changed</h3>
-                            <p class="takeaway"><strong>Good idea, unclear execution.</strong> The biggest fix was making Gizmo's purpose obvious on first visit.</p>
-                            <ol class="findings">
-                                <li><strong>Gizmo needed an introduction.</strong> People didn't understand what it was on first visit.</li>
-                                <li><strong>They wanted to review before buying.</strong> They looked for more detail before committing.</li>
-                                <li><strong>Missing detail caused hesitation.</strong> It cost them extra steps.</li>
-                            </ol>
+                            <p>We tested the prototype with three people who matched our personas. <strong>Good idea, unclear execution.</strong> Gizmo needed an introduction, and shoppers wanted more detail before buying.</p>
                         </div>
 
                         <div class="sprint-visual">
-
                             <div class="sticky-grid">
                                 <div class="sticky-note green">
                                     <div class="icon-wrapper"><img src="../images/doodle-icons/interface/message-2.svg" alt="" class="doodle-icon"></div>
                                     <h4 class="note-title">Meet Gizmo Pop-up</h4>
-                                    <p class="note-content">A one-time intro so users know what Gizmo is.</p>
-                                    <span class="note-author">Change I</span>
+                                    <p class="note-content">A one-time intro.</p>
                                 </div>
                                 <div class="sticky-note green">
                                     <div class="icon-wrapper"><img src="../images/doodle-icons/interface/rectangle.svg" alt="" class="doodle-icon"></div>
                                     <h4 class="note-title">Richer Product Cards</h4>
-                                    <p class="note-content">Bigger photos and key specs on each pick.</p>
-                                    <span class="note-author">Change II</span>
+                                    <p class="note-content">Bigger photos, key specs.</p>
                                 </div>
                                 <div class="sticky-note green">
                                     <div class="icon-wrapper"><img src="../images/doodle-icons/interface/photo.svg" alt="" class="doodle-icon"></div>
                                     <h4 class="note-title">Pictures, Not Just Text</h4>
-                                    <p class="note-content">Answer Gizmo's questions by tapping images.</p>
-                                    <span class="note-author">Change III</span>
+                                    <p class="note-content">Tap images to answer.</p>
                                 </div>
                                 <div class="sticky-note green">
                                     <div class="icon-wrapper"><img src="../images/doodle-icons/interface/filter.svg" alt="" class="doodle-icon"></div>
                                     <h4 class="note-title">Always-on Filters</h4>
                                     <p class="note-content">A filter bar that stays visible.</p>
-                                    <span class="note-author">Change IV</span>
                                 </div>
                             </div>
-
                         </div>
                     </div>
 
-                    <!-- 4c. Before / after  (visual LEFT, text RIGHT) -->
                     <div class="sprint-row flip reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Sprint 5 · Iteration</span>
+                            <span class="step">Iteration</span>
                             <h3>Before and after</h3>
-                            <p>The pop-up gives the homepage a clear starting point, and image-based answers make Gizmo's questions faster to scan.</p>
+                            <p>Photos and a short prompt make Gizmo's first question quicker to answer.</p>
                         </div>
                         <div class="sprint-visual ba-stack">
-                            <div class="ba-pair">
-                                <figure class="ba">
-                                    <span class="ba-tag">Before</span>
-                                    <img src="../images/techtronics/first-prototype/home-screen.png" alt="Homepage before: no introduction to Gizmo">
-                                </figure>
-                                <figure class="ba">
-                                    <span class="ba-tag after">After</span>
-                                    <img src="../images/techtronics/final-prototype/Popup.png" alt="Homepage after: pop-up introducing Gizmo">
-                                </figure>
-                            </div>
                             <div class="ba-pair">
                                 <figure class="ba">
                                     <span class="ba-tag">Before</span>
@@ -686,44 +468,40 @@
                         <span class="sprint-num">05</span>
                         <div>
                             <h2 id="h-final">Final Solution</h2>
-                            <p class="sprint-intro">The refined design for desktop and mobile, with Gizmo at the center.</p>                        </div>
+                            <p class="sprint-intro">The refined design for desktop and mobile.</p>
+                        </div>
                     </header>
 
-                    <!-- 5a. Principles  (text on top, 3 boxes) -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
-                            <span class="step">Design principles</span>
-                            <h3>What the final design is built on</h3>
-                            <p>The first prototype was improved around three principles, each tied back to what we heard in research and testing.</p>
+                            <span class="step">Principles</span>
+                            <h3>What the design is built on</h3>
                         </div>
                         <div class="sprint-visual">
                             <div class="principle-row">
                                 <div class="principle-box">
                                     <i class="fa-solid fa-user principle-icon"></i>
-                                    <h3>User Centric</h3>
-                                    <p>Personalized AI shopping assistants</p>
+                                    <h3>User centric</h3>
+                                    <p>Personalized AI assistant</p>
                                 </div>
                                 <div class="principle-box">
                                     <i class="fa-solid fa-bolt-lightning principle-icon"></i>
-                                    <h3>Efficiency</h3>
-                                    <p>Streamlined 3-step guided shopping flow</p>
+                                    <h3>Efficient</h3>
+                                    <p>3-step guided shopping</p>
                                 </div>
                                 <div class="principle-box">
                                     <i class="fa-solid fa-eye principle-icon"></i>
                                     <h3>Inclusive</h3>
-                                    <p>WCAG 2.1 compliant interface</p>
+                                    <p>WCAG 2.1 compliant</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 5c. Desktop  (text on top, 4 laptops in 2x2) -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
                             <span class="step">Desktop</span>
                             <h3>Desktop experience</h3>
-                            <p>[Explain what the desktop version does differently: more room for comparison, a persistent filter, anything that uses the bigger screen.]</p>
-                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a screen to see the full page.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="laptop-grid">
@@ -734,7 +512,7 @@
                                         </div>
                                         <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
-                                    <div class="frame-meta"><h3>Main Dashboard</h3></div>
+                                    <div class="frame-meta"><h3>Dashboard</h3></div>
                                 </div>
                                 <div class="laptop-frame-card">
                                     <div class="laptop-mockup-wrapper">
@@ -743,7 +521,7 @@
                                         </div>
                                         <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
-                                    <div class="frame-meta"><h3>Guided Shopping</h3></div>
+                                    <div class="frame-meta"><h3>Guided shopping</h3></div>
                                 </div>
                                 <div class="laptop-frame-card">
                                     <div class="laptop-mockup-wrapper">
@@ -761,19 +539,16 @@
                                         </div>
                                         <div class="laptop-base-deck"><div class="laptop-display-notch-groove"></div></div>
                                     </div>
-                                    <div class="frame-meta"><h3>Express Checkout</h3></div>
+                                    <div class="frame-meta"><h3>Express checkout</h3></div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 5b. Mobile  (text on top, 4 phones) -->
                     <div class="sprint-row stack reveal-right">
                         <div class="sprint-text">
                             <span class="step">Mobile</span>
                             <h3>Mobile experience</h3>
-                            <p>[Walk through the mobile journey in three sentences: how someone lands, answers Gizmo's questions, and checks out.]</p>
-                            <p class="scroll-hint"><i class="fa-solid fa-hand-pointer"></i> Scroll inside a phone to see the full screen.</p>
                         </div>
                         <div class="sprint-visual">
                             <div class="device-row">
@@ -784,7 +559,7 @@
                                             <img src="../images/techtronics/final-prototype/Popup.png" alt="Final mobile: main dashboard" class="long-screen-img">
                                         </div>
                                     </div>
-                                    <div class="frame-meta"><h3>Main Dashboard</h3></div>
+                                    <div class="frame-meta"><h3>Dashboard</h3></div>
                                 </div>
                                 <div class="mobile-frame-card">
                                     <div class="iphone-mockup-wrapper">
@@ -793,7 +568,7 @@
                                             <img src="../images/techtronics/final-prototype/Gizmo - Guided Shopping Step 1.png" alt="Final mobile: guided shopping" class="long-screen-img">
                                         </div>
                                     </div>
-                                    <div class="frame-meta"><h3>Guided Shopping</h3></div>
+                                    <div class="frame-meta"><h3>Guided shopping</h3></div>
                                 </div>
                                 <div class="mobile-frame-card">
                                     <div class="iphone-mockup-wrapper">
@@ -811,7 +586,7 @@
                                             <img src="../images/techtronics/final-prototype/Gizmo Express Checkout.png" alt="Final mobile: express checkout" class="long-screen-img">
                                         </div>
                                     </div>
-                                    <div class="frame-meta"><h3>Express Checkout</h3></div>
+                                    <div class="frame-meta"><h3>Express checkout</h3></div>
                                 </div>
                             </div>
                         </div>
@@ -820,26 +595,12 @@
 
             </div><!-- /.case-body -->
 
-
-            <section class="next-project-section reveal-right">
-                <a href="../shellfund/shellfund.html" class="card next-project-card">
-                    <div class="next-project-body">
-                        <div class="next-project-text">
-                            <span class="badge red">NEXT PROJECT</span>
-                            <h2>Student Financial App</h2>
-                            <p>Helping college students manage personal finance through integrating Generative Artificial Intelligence tools into key workflows.</p>
-                        </div>
-                        <div class="next-project-media">
-                            <img src="../images/shellfund/shellfund-preview.png" alt="Student Financial App Preview" class="next-project-img">
-                        </div>
-                    </div>
-                </a>
-            </section>
+            <nav class="project-pager" data-current="techtronics"></nav>
 
         </main>
+
     </div>
 
     <script src="../main.js"></script>
 </body>
-
 </html>

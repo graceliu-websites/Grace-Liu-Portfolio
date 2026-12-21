@@ -15,11 +15,11 @@
 body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaption, button {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
-.project-hero, .case-body, .next-project-section {
+.project-hero, .case-body {
     width: 100%; margin-left: auto; margin-right: auto;
     padding-left: 0 !important; padding-right: 0 !important;
 }
-.case-body, .next-project-section { max-width: var(--case-w); }
+.case-body { max-width: var(--case-w); }
 
 /* =====================================================
    SHELLFUND HERO (centered, tools orbit the poster)
@@ -575,7 +575,6 @@ body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaptio
 .ct-quote em { font-style:normal; color: var(--accent-soft); text-decoration: underline wavy rgba(255,138,117,.6); text-underline-offset: 6px; }
 
 /* ---- 2a need grid ---- */
-.need-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:12px; list-style:none; }
 .need-grid li { display:flex; flex-direction:column; gap:4px; padding:16px 18px; background:#14161d; border:1px solid var(--line); border-radius:12px; }
 .need-grid li:last-child { grid-column: 1 / -1; }
 .need-grid i { margin-bottom:6px; font-size:18px; color: var(--accent-soft); }
@@ -590,13 +589,10 @@ body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaptio
 .interview small { margin-top:auto; font-size:12px; color: var(--text-muted); }
 
 /* ---- 2c persona ---- */
-.persona-card-sf { padding:24px; background:#14161d; border:1px solid var(--line); border-radius:16px; }
 .persona-card-sf header { display:flex; align-items:center; gap:16px; margin-bottom:16px; }
 .persona-card-sf img { width:72px; height:72px; object-fit:cover; border-radius:50%; background:#0e0f13; border:2px solid var(--accent); }
 .persona-card-sf header strong { display:block; font-size:18px; color:#fff; }
 .persona-card-sf header span { font-size:13px; color: var(--text-muted); }
-.persona-quote-sf { margin-bottom:18px; padding:2px 0 2px 14px; font-size:15px; font-style:italic; line-height:1.6; color:#e2e4e9; border-left:3px solid var(--accent); }
-.persona-cols { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
 .persona-cols h4 { display:flex; align-items:center; gap:8px; margin-bottom:8px; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
 .persona-cols h4.good { color:#8ce99a; } .persona-cols h4.bad { color:#ffb088; }
 .persona-cols ul { padding-left:18px; }
@@ -621,7 +617,7 @@ body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaptio
 /* ---- 3c moodboards ---- */
 .mood-grid { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:18px; }
 .mood { position:relative; margin:0; overflow:hidden; background:#14161d; border:1px solid var(--line); border-radius:14px; }
-.mood img { display:block; width:100%; aspect-ratio: 4/3; object-fit:cover; background:#0e0f13; }
+.mood img { display:block; width:100%; height:auto; max-height:420px; object-fit:contain; background:#0e0f13; }
 .mood figcaption { display:flex; flex-direction:column; gap:2px; padding:12px 14px 14px; }
 .mood figcaption strong { font-size:14px; color:#fff; }
 .mood figcaption span { font-size:12.5px; color: var(--text-muted); }
@@ -764,3 +760,200 @@ body, main, section, div, p, span, h1, h2, h3, h4, h5, h6, th, td, li, figcaptio
 
 .evidence > .visual-pair { margin: 0 20px 20px; }
 .stat-chips li { background: rgba(228, 70, 47, 0.1); border-color: rgba(228, 70, 47, 0.35); }
+
+/* =====================================================
+   ADDITIONS: AI badge, stacked images, prompt boxes
+   ===================================================== */
+
+/* ---- AI prompt box (white), sits just under each section's title and intro ---- */
+.prompt-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 20px 24px;
+    background: #ffffff;
+    border: 1px solid #e4e6ec;
+    border-left: 3px solid var(--accent);
+    border-radius: 14px;
+}
+.sprint-head + .prompt-box { margin-top: -32px; }
+.prompt-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #c93a25;
+}
+.prompt-text {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #1a1c23;
+    white-space: pre-wrap;
+}
+/* several prompts in one box: thin divider between them */
+.prompt-text + .prompt-text { margin-top: 4px; padding-top: 12px; border-top: 1px solid #e4e6ec; }/* AI in UX badge: plain label with hairlines, not a button-like pill */
+.hero-badge-wrapper .badge.red {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+}
+.hero-badge-wrapper .badge.red::before,
+.hero-badge-wrapper .badge.red::after {
+    content: "";
+    width: 32px;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.6;
+}
+
+/* stacked images: user flow and wireframes, centered, never taller than the screen */
+.visual-stack { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.visual-stack .visual { width: 100%; max-width: 720px; }
+.visual-stack .visual-small { max-width: 460px; }
+.visual-stack .visual-frame img { max-height: 70vh; object-fit: contain; }
+
+/* even spacing between blocks inside any visual column */
+.sprint-visual:not(.interview-list) > * + * { margin-top: 24px; }
+
+/* "after" phones get an accent label */
+.mobile-frame-card.after .frame-meta h3 { color: var(--accent-soft); }
+
+/* ---- readability: larger text, lighter grey ---- */
+:root { --text-muted: #c4c8d4; }
+
+/* body copy */
+.sprint-text p { font-size: 17px; line-height: 1.8; color: #d0d3dd; }
+.sprint-intro { font-size: 16.5px; }
+.hero-description-text { font-size: 17.5px; color: #d0d3dd; }
+.overview-card p { font-size: 16px; color: #d0d3dd; }
+
+/* card text */
+.interview p { font-size: 16px; }
+.need-grid strong { font-size: 16.5px; }
+.guard p { font-size: 15.5px; color: #d0d3dd; }
+.risk-list strong { font-size: 16.5px; }
+.risk-list em { font-size: 15px; }
+.walk-col li { font-size: 15.5px; color: #d0d3dd; }
+.walk-col h4 { font-size: 15px; }
+.stat-chips li { font-size: 15px; }
+.prompt-text { font-size: 15px; }
+
+/* captions */
+.visual figcaption, .visual-caption { font-size: 15px; }
+.mood figcaption strong { font-size: 16px; }
+.mood figcaption span { font-size: 14.5px; }
+.frame-meta h3 { font-size: 15px; }
+
+/* small uppercase labels: at least 13px */
+.sprint-text .step,
+.interview .theme,
+.ct-tag,
+.meta-label,
+.tool-label,
+.prompt-label { font-size: 13px; }
+.walk-col li strong { font-size: 15px; }
+
+/* ---- Maya persona + needs: one panel ---- */
+.persona-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px;
+    background: #14161d;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+.pp-head { display: flex; align-items: center; gap: 20px; }
+.pp-head img {
+    flex-shrink: 0;
+    width: 128px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center 20%;   /* keeps her face in frame */
+    background: #0e0f13;
+    border: 0px solid var(--accent);
+    border-radius: 16px;
+}
+.pp-head strong { display: block; font-size: 20px; line-height: 1.2; color: #fff; }
+.pp-head span { display: block; margin-top: 4px; font-size: 15px; color: var(--text-muted); }
+
+.pp-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+}
+.pp-cols h4, .pp-needs h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.pp-cols h4.good { color: #8ce99a; }
+.pp-cols h4.bad  { color: #ffb088; }
+.pp-cols ul, .pp-needs ul { list-style: none; }
+.pp-cols li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #d0d3dd;
+}
+.pp-cols li + li { margin-top: 8px; }
+.pp-cols li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 6px;
+    height: 6px;
+    background: currentColor;
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+.pp-needs { padding-top: 24px; border-top: 1px solid var(--line); }
+.pp-needs h4 { margin-bottom: 16px; color: var(--accent-soft); }
+.pp-needs ul { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+.pp-needs li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #fff;
+}
+.pp-needs li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 6px;
+    height: 6px;
+    background: var(--accent-soft);
+    border-radius: 50%;
+}
+
+@media (max-width: 560px) {
+    .persona-panel { padding: 24px; }
+    .pp-cols, .pp-needs ul { grid-template-columns: 1fr; }
+}

@@ -782,62 +782,60 @@ h2 {
 .imessage-bubble-link {
     text-decoration: none;
     position: absolute;
-    top: auto;
-    left: auto;
-    right: 10px;
-    bottom: -115px;        /* below the ring */
+    left: 50%;
+    bottom: -84px;                 /* sits just under the ring text */
+    transform: translateX(-50%);
     z-index: 10;
 }
 
 .imessage-bubble {
     background-color: #1565c0;
     color: #ffffff;
-    padding: 14px 28px; /* Increased padding (top/bottom left/right) */
+    padding: 12px 24px;
     border-radius: 26px;
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 600;
     white-space: nowrap;
     position: relative;
-    top: 0;     
     display: inline-flex;
     align-items: center;
+    gap: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
 }
 
+.imessage-bubble i {
+    font-size: 0.85em;
+    transition: transform 0.25s ease;
+}
+
+/* tail points up toward the portrait */
 .imessage-bubble::before {
     content: "";
     position: absolute;
-    bottom: 0;
-    right: -15px;
-    height: 18px;
-    width: 15px;
-    background-color: #3d4ef5; /* IMPORTANT: Must match your exact Hero Blue */
-    border-bottom-left-radius: 15px;
-    z-index: 0;
-}
-
-.imessage-bubble::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    right: -7px;
-    height: 15px;
-    width: 15px;
-    background-color: #1565c0;
-    border-bottom-left-radius: 12px;
+    top: -7px;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    background-color: inherit;
+    border-radius: 3px;
+    transform: translateX(-50%) rotate(45deg);
     z-index: -1;
 }
 
-
 .imessage-bubble-link:hover .imessage-bubble {
-    transform: scale(1.08);
+    transform: scale(1.06);
     background-color: #0d4f9e;
 }
 
-.imessage-bubble-link:hover .imessage-bubble::after {
-   background-color: #0d4f9e;
+.imessage-bubble-link:hover .imessage-bubble i {
+    transform: translateX(4px);
+}
+
+.imessage-bubble-link:focus-visible .imessage-bubble {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
 }
 
 /* Profile Image Styles (Hover zoom removed) */
@@ -1512,7 +1510,7 @@ h2 {
 .pull-quote p {
     margin: 0;
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(1.4rem, 2vw, 1.75rem);
+    font-size: clamp(2.0rem, 2vw, 1.75rem);
     line-height: 1.4;
     color: #f2f2f2;
 }
@@ -1850,4 +1848,82 @@ h2 {
     .feat-card .project-card { height: 460px; }
     .proj-stage.small { height: 400px; }
     .proj-stage.small .project-card { height: 320px; }
+}
+
+/* ---- project pager: ← ● ● ● ● ● → ---- */
+.project-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    max-width: 1040px;
+    margin: 64px auto 0;
+    padding: 32px 0 64px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.pager-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+.pager-arrow:hover, .pager-arrow:focus-visible {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #fff;
+}
+.pager-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.pager-dot {
+    position: relative;
+    display: block;
+    width: 28px;                 /* big tap area; the visible dot is the ::before */
+    height: 28px;
+}
+.pager-dot::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    background: rgba(255, 255, 255, 0.45);
+    border-radius: 50%;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.pager-dot:hover::before, .pager-dot:focus-visible::before { background: #fff; transform: scale(1.25); }
+.pager-dot.is-current::before { background: #fff; }
+
+/* project name on hover / keyboard focus */
+.pager-dot::after {
+    content: attr(data-name);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    padding: 6px 12px;
+    font: 600 14px/1.2 'Inter', sans-serif;
+    white-space: nowrap;
+    color: #111;
+    background: #fff;
+    border-radius: 8px;
+    opacity: 0;
+    transform: translate(-50%, 4px);
+    pointer-events: none;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.pager-dot:hover::after, .pager-dot:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+    .pager-arrow, .pager-dot::before, .pager-dot::after { transition: none; }
 }

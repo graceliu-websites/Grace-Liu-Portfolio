@@ -141,7 +141,7 @@
 
 /* ---------- 5. FIGURES ---------- */
 .tre-figure { display: flex; flex-direction: column; align-items: center; gap: var(--s2); margin: 0; }
-.tre-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-img); border: 1px solid var(--line); background: var(--card); }
+.tre-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-img); border: 0px solid var(--line); background: var(--card); }
 .tre-figure figcaption { text-align: center; font-size: .875rem; line-height: 1.5; color: var(--muted); }
 .tre-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); align-items: start; }
 .tre-pair .tre-figure img { aspect-ratio: 4 / 3; object-fit: cover; }
